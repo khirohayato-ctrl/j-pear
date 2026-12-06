@@ -46,9 +46,9 @@
   <meta name="google-site-verification" content="9oPLZUC1VdC0JEDWU_axy80LCGjtFRMykZtkxjB0MYo" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>30年以上の技術・設計・組織マネジメントの実務経験｜J-pear代表プロフィール</title>
-  <meta name="description" content="J-pear代表のプロフィール。自動車産業での実務経験、技術・設計・研究開発、約30名・4グループの組織管理、TPS・自工程完結・5S・標準化の実務とJ-pearを立ち上げた理由をご紹介します。" />
-  <meta name="keywords" content="経営アドバイザー 実務経験,技術戦略,J-pear,プロフィール,TPS,自工程完結,5S,標準化,組織管理" />
+  <title>30年以上の技術・設計・組織マネジメントの実務経験｜代表プロフィール｜J-pear</title>
+  <meta name="description" content="30年以上の自動車産業実務、約20年の技術・設計・研究開発、約30名・4グループの組織管理、TPS・5S・標準化の実務経験を持つJ-pear代表のプロフィールです。" />
+  <meta name="keywords" content="代表プロフィール,技術 設計 研究開発,組織マネジメント,TPS 自工程完結 5S 標準化,J-pear" />
   <link rel="canonical" href="https://khirohayato-ctrl.github.io/j-pear/06-profile.html" />
   <meta name="robots" content="index, follow" />
   <meta name="application-name" content="J-pear（ジェイ・ペア）" />
@@ -57,11 +57,11 @@
   <meta property="og:locale" content="ja_JP" />
   <meta property="og:url" content="https://khirohayato-ctrl.github.io/j-pear/06-profile.html" />
   <meta property="og:site_name" content="J-pear（ジェイ・ペア）" />
-  <meta property="og:title" content="30年以上の技術・設計・組織マネジメントの実務経験｜J-pear代表プロフィール" />
-  <meta property="og:description" content="30年以上の技術・設計・組織マネジメントの実務経験とJ-pearを立ち上げた理由をご案内します。" />
+  <meta property="og:title" content="30年以上の技術・設計・組織マネジメントの実務経験｜代表プロフィール｜J-pear" />
+  <meta property="og:description" content="J-pear代表の経歴と実務経験をご案内します。" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="30年以上の技術・設計・組織マネジメントの実務経験｜J-pear代表プロフィール" />
-  <meta name="twitter:description" content="30年以上の技術・設計・組織マネジメントの実務経験とJ-pearを立ち上げた理由をご案内します。" />
+  <meta name="twitter:title" content="30年以上の技術・設計・組織マネジメントの実務経験｜代表プロフィール｜J-pear" />
+  <meta name="twitter:description" content="J-pear代表の経歴と実務経験をご案内します。" />
 
   <script src="https://cdn.tailwindcss.com"></script>
 
@@ -85,7 +85,7 @@
     }
 
     html {
-      scroll-padding-top: 84px;
+      scroll-padding-top: 76px;
     }
 
     body {
@@ -116,15 +116,47 @@
     .border-brand-gold { border-color: #C5A059; }
     .border-brand-gold-light { border-color: #E8CF84; }
 
-    .panel-profile-hero {
+    .panel-profile {
       background: linear-gradient(165deg, #F7F3E8 0%, #ECE4D1 100%);
       color: #0B213D;
+      border-top: 4px solid #C5A059;
     }
 
-    .panel-profile-body {
-      background: linear-gradient(165deg, #FAF6EC 0%, #F2EBD9 100%);
+    .nav-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 11px;
+      border-radius: 6px;
+      border: 1.5px solid #0B213D;
+      background-color: #FFFFFF;
       color: #0B213D;
-      border-top: 4px solid #C5A059;
+      font-weight: 700;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+    .nav-box:hover {
+      background-color: #0B213D;
+      color: #E8CF84;
+      border-color: #0B213D;
+      transform: translateY(-1px);
+    }
+
+    .nav-box-contact {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 13px;
+      border-radius: 6px;
+      border: 1.5px solid #C5A059;
+      background-color: #0B213D;
+      color: #FFFFFF;
+      font-weight: 700;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+    .nav-box-contact:hover {
+      background-color: #133159;
+      color: #E8CF84;
+      transform: translateY(-1px);
     }
 
     .gold-rule-full {
@@ -139,43 +171,28 @@
       transform: scaleX(1);
     }
 
-    .reveal-block {
+    .reveal-rise {
       opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translate3d(0, 80px, 0) scale(0.985);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
     }
-    .reveal-block.is-visible {
+    .reveal-rise.is-visible {
       opacity: 1;
-      transform: translateY(0);
+      transform: translate3d(0, 0, 0) scale(1);
     }
 
-    .btn-gold {
-      background: linear-gradient(135deg, #C5A059 0%, #E8CF84 55%, #D4AF37 100%);
-      color: #061326;
-      font-weight: 700;
-      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), filter 0.22s ease, box-shadow 0.22s ease;
-    }
-    .btn-gold:hover {
-      filter: brightness(1.04);
-      transform: translateY(-2px);
-      box-shadow: 0 10px 22px -6px rgba(212, 175, 55, 0.45);
-    }
-
-    .btn-navy {
-      background-color: #0B213D;
-      color: #FFFFFF;
-      font-weight: 700;
-      border: 1px solid rgba(212, 175, 55, 0.45);
-      transition: background-color 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
-    }
-    .btn-navy:hover {
-      background-color: #133159;
-      transform: translateY(-2px);
-      box-shadow: 0 10px 20px -6px rgba(11, 33, 61, 0.32);
+    @media (min-width: 1024px) {
+      .pc-screen-page {
+        min-height: calc(100vh - 72px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .reveal-block {
+      .reveal-rise {
         opacity: 1;
         transform: none;
         transition: none;
@@ -184,21 +201,39 @@
         transform: scaleX(1);
         transition: none;
       }
-      .btn-gold, .btn-navy {
+      .nav-box, .nav-box-contact {
         transition: none;
       }
     }
   </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "トップページ",
+        "item": "https://khirohayato-ctrl.github.io/j-pear/index.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "06｜代表プロフィール",
+        "item": "https://khirohayato-ctrl.github.io/j-pear/06-profile.html"
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="antialiased">
 
-  <!-- =====================================================================
-       HEADER NAVIGATION
-  ===================================================================== -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200/90 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-3">
       <a href="index.html" class="flex items-center gap-2.5 shrink-0 focus:outline-none group">
-        <svg viewBox="0 0 220 75" class="h-10 sm:h-11 w-auto transition-transform duration-200 group-hover:scale-[1.02]" role="img" aria-label="J-pear（ジェイ-ペア）">
+        <svg viewBox="0 0 220 75" class="h-9 lg:h-10 w-auto transition-transform duration-200 group-hover:scale-[1.02]" role="img" aria-label="J-pear（ジェイ-ペア）">
           <defs>
             <linearGradient id="headerGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stop-color="#B88E3E" />
@@ -215,16 +250,14 @@
         </span>
       </a>
 
-      <nav aria-label="メインナビゲーション" class="hidden lg:flex items-center gap-4 xl:gap-5 text-[13px] xl:text-sm font-semibold text-brand-navy whitespace-nowrap shrink-0">
-        <a href="02-concept.html" class="hover:text-amber-700 transition">理念・コンセプト</a>
-        <a href="03-management-issues.html" class="hover:text-amber-700 transition">経営課題</a>
-        <a href="04-advisory-services.html" class="hover:text-amber-700 transition">相談・助言領域</a>
-        <a href="05-consultation-flow.html" class="hover:text-amber-700 transition">ご相談の進め方</a>
-        <a href="06-profile.html" class="text-amber-700 underline underline-offset-4 transition">代表プロフィール</a>
-        <a href="07-faq.html" class="hover:text-amber-700 transition">よくある質問</a>
-        <a href="08-contact.html" class="px-4 py-2 rounded-xl btn-navy shadow-sm">
-          お問い合わせ
-        </a>
+      <nav aria-label="メインナビゲーション" class="hidden lg:flex items-center gap-2 xl:gap-2.5 text-xs xl:text-[13px] whitespace-nowrap shrink-0">
+        <a href="02-concept.html" class="nav-box">理念・コンセプト</a>
+        <a href="03-management-issues.html" class="nav-box">経営課題</a>
+        <a href="04-advisory-services.html" class="nav-box">相談・助言領域</a>
+        <a href="05-consultation-flow.html" class="nav-box">ご相談の進め方</a>
+        <a href="06-profile.html" class="nav-box">代表プロフィール</a>
+        <a href="07-faq.html" class="nav-box">よくある質問</a>
+        <a href="08-contact.html" class="nav-box-contact">お問い合わせ</a>
       </nav>
 
       <button
@@ -241,22 +274,21 @@
       </button>
     </div>
 
-    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-1.5 shadow-lg">
-      <a href="index.html" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-brand-navy hover:bg-slate-50">01｜トップページ</a>
-      <a href="02-concept.html" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-brand-navy hover:bg-slate-50">02｜J-pearの理念・コンセプト</a>
-      <a href="03-management-issues.html" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-brand-navy hover:bg-slate-50">03｜中小企業の経営課題</a>
-      <a href="04-advisory-services.html" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-brand-navy hover:bg-slate-50">04｜相談・助言領域</a>
-      <a href="05-consultation-flow.html" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-brand-navy hover:bg-slate-50">05｜ご相談の進め方</a>
-      <a href="06-profile.html" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-bold text-amber-700 bg-amber-50/60">06｜代表プロフィール</a>
-      <a href="07-faq.html" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-brand-navy hover:bg-slate-50">07｜よくある質問</a>
-      <a href="08-contact.html" onclick="closeMobileMenu()" class="block px-3 py-3 rounded-xl text-center text-sm font-bold btn-navy mt-2">08｜お問い合わせ</a>
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-2 shadow-lg">
+      <a href="index.html" onclick="closeMobileMenu()" class="block w-full px-4 py-2.5 rounded-lg border border-brand-navy text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-amber-200 transition">トップページ</a>
+      <a href="02-concept.html" onclick="closeMobileMenu()" class="block w-full px-4 py-2.5 rounded-lg border border-brand-navy text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-amber-200 transition">理念・コンセプト</a>
+      <a href="03-management-issues.html" onclick="closeMobileMenu()" class="block w-full px-4 py-2.5 rounded-lg border border-brand-navy text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-amber-200 transition">経営課題</a>
+      <a href="04-advisory-services.html" onclick="closeMobileMenu()" class="block w-full px-4 py-2.5 rounded-lg border border-brand-navy text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-amber-200 transition">相談・助言領域</a>
+      <a href="05-consultation-flow.html" onclick="closeMobileMenu()" class="block w-full px-4 py-2.5 rounded-lg border border-brand-navy text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-amber-200 transition">ご相談の進め方</a>
+      <a href="06-profile.html" onclick="closeMobileMenu()" class="block w-full px-4 py-2.5 rounded-lg border border-brand-navy text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-amber-200 transition">代表プロフィール</a>
+      <a href="07-faq.html" onclick="closeMobileMenu()" class="block w-full px-4 py-2.5 rounded-lg border border-brand-navy text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-amber-200 transition">よくある質問</a>
+      <a href="08-contact.html" onclick="closeMobileMenu()" class="block w-full px-4 py-3 rounded-lg border border-brand-gold bg-brand-navy text-center text-sm font-bold text-white">お問い合わせ</a>
     </div>
   </header>
 
   <main>
-    <!-- パンくずリスト -->
     <div class="bg-brand-navy-dark text-slate-300 text-xs border-b border-white/10">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5">
         <nav aria-label="パンくずリスト" class="flex items-center gap-2">
           <a href="index.html" class="hover:text-brand-gold-light transition">トップページ</a>
           <span>/</span>
@@ -265,120 +297,70 @@
       </div>
     </div>
 
-    <!-- =====================================================================
-         06｜代表プロフィール（H1）
-    ===================================================================== -->
-    <section class="panel-profile-hero py-16 sm:py-24 is-visible">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 reveal-block is-visible">
-        <p class="text-xs font-bold tracking-widest text-brand-gold-dark uppercase">06｜代表プロフィール</p>
-        <h1 class="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-brand-navy leading-snug">
-          30年以上の技術・設計・組織マネジメントの実務経験
-        </h1>
-        <div class="gold-rule-full"></div>
-        <p class="text-sm sm:text-base text-slate-800 leading-relaxed max-w-3xl">
-          自動車産業での実務経験や組織管理、現場改善の知見をもとに、中小企業の経営改善・技術戦略・業務改善を支援しています。
-        </p>
-      </div>
-    </section>
-
-    <section class="panel-profile-body py-16 sm:py-24">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-
-        <!-- 自動車産業での実務経験 -->
-        <article class="reveal-block rounded-2xl bg-white border border-amber-200/90 p-6 sm:p-8 shadow-md space-y-3">
-          <h2 class="font-heading text-xl sm:text-2xl font-bold text-brand-navy">自動車産業での実務経験</h2>
-          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
-            30年以上にわたり自動車産業の現場・開発・管理の業務に携わってきました。品質やコスト、納期、安全、人材育成が厳しく求められる環境で培った実務経験は、業種を問わず企業の仕組みづくりや課題整理に活かせる基盤となっています。
-          </p>
-        </article>
-
-        <!-- 技術・設計・研究開発 -->
-        <article class="reveal-block rounded-2xl bg-white border border-amber-200/90 p-6 sm:p-8 shadow-md space-y-3">
-          <h2 class="font-heading text-xl sm:text-2xl font-bold text-brand-navy">技術・設計・研究開発</h2>
-          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
-            技術・設計・研究開発に約20年従事し、CADを用いた設計開発や複数の特許取得にも関わってきました。技術や商品の強みをどう整理し、付加価値や新規テーマにつなげるかという技術戦略の視点から助言を行います。
-          </p>
-        </article>
-
-        <!-- 約30名・4グループの組織管理 -->
-        <article class="reveal-block rounded-2xl bg-white border border-amber-200/90 p-6 sm:p-8 shadow-md space-y-3">
-          <h2 class="font-heading text-xl sm:text-2xl font-bold text-brand-navy">約30名・4グループの組織管理</h2>
-          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
-            約8年間の管理職経験の中で、約30名・4グループの組織マネジメントを担当しました。メンバーの育成や役割分担、業務の偏り解消、部門間連携など、人が育ち組織が機能するための実践的な経験を積んでいます。
-          </p>
-        </article>
-
-        <!-- TPS・自工程完結・5S・標準化 -->
-        <article class="reveal-block rounded-2xl bg-white border border-amber-200/90 p-6 sm:p-8 shadow-md space-y-3">
-          <h2 class="font-heading text-xl sm:text-2xl font-bold text-brand-navy">TPS・自工程完結・5S・標準化</h2>
-          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
-            TPS（トヨタ生産方式）、自工程完結、5S、標準化、業務改善などの実務に取り組んできました。ムダや手戻りを減らし、一人ひとりが責任と納得感を持って仕事を進められる現場の仕組みづくりを大切にしています。
-          </p>
-        </article>
-
-        <!-- J-pearを立ち上げた理由 -->
-        <article class="reveal-block rounded-2xl bg-white border border-amber-200/90 p-6 sm:p-8 shadow-md space-y-3">
-          <h2 class="font-heading text-xl sm:text-2xl font-bold text-brand-navy">J-pearを立ち上げた理由</h2>
-          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
-            企業の成長には、技術や商品だけでなく、人材・組織・仕事の進め方・経営判断など、複数の要素がつながっています。これまでの実務経験を中小企業の経営者の皆様との対話に活かし、課題の整理から今後の方向性づくりまで一緒に考えたいと考え、J-pearを立ち上げました。
-          </p>
-        </article>
-
-        <!-- 概要 -->
-        <div class="reveal-block rounded-2xl bg-gradient-to-r from-[#061326] via-[#0B213D] to-[#133159] text-white p-6 sm:p-8 border border-brand-gold-light/50 shadow-md">
-          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-4 mb-5 border-b border-white/15">
-            <h2 class="font-heading text-lg font-bold text-brand-gold-light">J-pear 概要</h2>
-            <span class="text-xs text-slate-300">経営・技術戦略アドバイザー</span>
-          </div>
-          <dl class="grid grid-cols-1 md:grid-cols-3 gap-5 text-xs sm:text-sm">
-            <div class="space-y-1">
-              <dt class="text-brand-gold-pale font-bold">名称</dt>
-              <dd class="text-white font-semibold text-sm sm:text-base">J-pear（ジェイ-ペア）</dd>
-            </div>
-            <div class="space-y-1">
-              <dt class="text-brand-gold-pale font-bold">肩書き</dt>
-              <dd class="text-white font-semibold text-sm sm:text-base">経営・技術戦略アドバイザー</dd>
-            </div>
-            <div class="space-y-1">
-              <dt class="text-brand-gold-pale font-bold">拠点・対応地域</dt>
-              <dd class="text-white font-semibold text-sm sm:text-base">鹿児島県霧島市</dd>
-              <dd class="text-slate-300 text-xs leading-relaxed">鹿児島・九州を中心に訪問、オンラインにて全国対応</dd>
-            </div>
-          </dl>
+    <section class="panel-profile pc-screen-page py-14 sm:py-20 lg:py-12 is-visible">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 w-full reveal-rise is-visible">
+        <div class="space-y-2.5">
+          <h1 class="font-heading text-xl sm:text-2xl lg:text-[30px] font-bold text-brand-navy leading-snug">
+            06｜代表プロフィール：30年以上の技術・設計・組織マネジメントの実務経験
+          </h1>
+          <div class="gold-rule-full"></div>
         </div>
 
-        <!-- 関連リンク -->
-        <div class="reveal-block rounded-2xl bg-brand-navy text-white p-6 sm:p-8 border border-brand-gold-light/50 shadow-lg flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-          <div class="space-y-1.5">
-            <p class="text-xs font-bold text-brand-gold-light uppercase">NEXT STEP</p>
-            <h2 class="font-heading text-lg sm:text-xl font-bold">よくある質問とお問い合わせ</h2>
-            <p class="text-xs sm:text-sm text-slate-200">
-              ご相談に関する疑問の確認や、経営・技術・組織・業務改善のご相談はこちらからお進みください。
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="rounded-2xl bg-white border border-amber-200/90 p-5 shadow-md space-y-2">
+            <h2 class="font-heading text-base lg:text-lg font-bold text-brand-navy">自動車産業での実務経験</h2>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              30年以上にわたり自動車産業の現場・開発・管理の業務に携わり、品質・コスト・納期・安全・人材育成が求められる環境で実践的な経験を積んできました。
             </p>
           </div>
-          <div class="flex flex-wrap gap-3 shrink-0">
-            <a href="07-faq.html" class="px-4 py-3 rounded-xl bg-white/15 hover:bg-white/25 border border-brand-gold-light/60 text-white font-semibold text-xs sm:text-sm transition">
-              よくある質問
-            </a>
-            <a href="08-contact.html" class="px-4 py-3 rounded-xl btn-gold text-xs sm:text-sm">
-              お問い合わせへ
-            </a>
+
+          <div class="rounded-2xl bg-white border border-amber-200/90 p-5 shadow-md space-y-2">
+            <h2 class="font-heading text-base lg:text-lg font-bold text-brand-navy">技術・設計・研究開発</h2>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              技術・設計・研究開発に約20年従事し、CADによる設計開発や複数の特許取得に関わりました。技術や商品の強みを活かした技術戦略の助言につなげています。
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-amber-200/90 p-5 shadow-md space-y-2">
+            <h2 class="font-heading text-base lg:text-lg font-bold text-brand-navy">約30名・4グループの組織管理</h2>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              約8年間の管理職経験の中で約30名・4グループの組織マネジメントを担当し、人材育成、役割分担、業務の偏り解消、部門間連携に取り組んできました。
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-amber-200/90 p-5 shadow-md space-y-2">
+            <h2 class="font-heading text-base lg:text-lg font-bold text-brand-navy">TPS・自工程完結・5S・標準化</h2>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              TPS（トヨタ生産方式）、自工程完結、5S、標準化、業務改善などの実務経験をもとに、ムダや手戻りを減らし現場で定着する仕組みづくりを支援します。
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-amber-200/90 p-5 shadow-md space-y-2">
+            <h2 class="font-heading text-base lg:text-lg font-bold text-brand-navy">J-pearを立ち上げた理由</h2>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              企業の成長には、技術・商品だけでなく、人材・組織・仕事の仕組み・経営判断など多くの要素がつながっています。これまでの実務経験を中小企業の経営者の皆様との対話に活かし、課題の整理から今後の方向性づくりまで一緒に考えたいという想いからJ-pearを立ち上げました。
+            </p>
+          </div>
+
+          <div class="hidden lg:flex items-center justify-center rounded-2xl bg-white/85 border border-amber-300/80 p-4 shadow-sm">
+            <svg viewBox="0 0 260 110" class="w-full h-auto" role="img" aria-label="実務経験の柱の図">
+              <rect x="12" y="18" width="236" height="74" rx="12" fill="#0B213D" />
+              <text x="130" y="38" text-anchor="middle" fill="#E8CF84" font-size="10" font-weight="bold">実務経験の3つの柱</text>
+              <text x="130" y="56" text-anchor="middle" fill="#FFFFFF" font-size="10">30年超の産業実務 × 約20年の技術開発</text>
+              <text x="130" y="74" text-anchor="middle" fill="#F4E5B8" font-size="9">約30名・4グループの組織管理経験</text>
+            </svg>
           </div>
         </div>
-
       </div>
     </section>
   </main>
 
-  <!-- =====================================================================
-       FOOTER
-  ===================================================================== -->
-  <footer class="bg-brand-navy-dark text-slate-300 py-12 border-t-4 border-brand-gold">
+  <footer class="bg-brand-navy-dark text-slate-300 py-10 border-t-4 border-brand-gold">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-white/10">
         <div class="space-y-2">
           <div class="inline-block bg-white px-3.5 py-1.5 rounded-xl shadow-sm">
-            <svg viewBox="0 0 220 75" class="h-9 w-auto" role="img" aria-label="J-pear（ジェイ-ペア）">
+            <svg viewBox="0 0 220 75" class="h-8 w-auto" role="img" aria-label="J-pear（ジェイ-ペア）">
               <defs>
                 <linearGradient id="footerGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                   <stop offset="0%" stop-color="#B88E3E" />
@@ -396,19 +378,19 @@
           </p>
         </div>
 
-        <nav aria-label="フッターナビゲーション" class="flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm font-medium text-slate-300">
+        <nav aria-label="フッターナビゲーション" class="flex flex-wrap gap-x-4 gap-y-2 text-xs sm:text-sm font-medium text-slate-300">
           <a href="index.html" class="hover:text-brand-gold-light transition">トップページ</a>
-          <a href="02-concept.html" class="hover:text-brand-gold-light transition">理念・コンセプト</a>
-          <a href="03-management-issues.html" class="hover:text-brand-gold-light transition">経営課題</a>
-          <a href="04-advisory-services.html" class="hover:text-brand-gold-light transition">相談・助言領域</a>
-          <a href="05-consultation-flow.html" class="hover:text-brand-gold-light transition">ご相談の進め方</a>
-          <a href="06-profile.html" class="hover:text-brand-gold-light transition">代表プロフィール</a>
-          <a href="07-faq.html" class="hover:text-brand-gold-light transition">よくある質問</a>
-          <a href="08-contact.html" class="hover:text-brand-gold-light transition">お問い合わせ</a>
+          <a href="02-concept.html" class="hover:text-brand-gold-light transition">02｜理念・コンセプト</a>
+          <a href="03-management-issues.html" class="hover:text-brand-gold-light transition">03｜経営課題</a>
+          <a href="04-advisory-services.html" class="hover:text-brand-gold-light transition">04｜相談・助言領域</a>
+          <a href="05-consultation-flow.html" class="hover:text-brand-gold-light transition">05｜ご相談の進め方</a>
+          <a href="06-profile.html" class="hover:text-brand-gold-light transition">06｜代表プロフィール</a>
+          <a href="07-faq.html" class="hover:text-brand-gold-light transition">07｜よくある質問</a>
+          <a href="08-contact.html" class="hover:text-brand-gold-light transition">08｜お問い合わせ</a>
         </nav>
       </div>
 
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
         <p>&copy; J-pear（ジェイ-ペア）鹿児島県霧島市 All Rights Reserved.</p>
         <p>経営・技術戦略アドバイザー</p>
       </div>
@@ -433,30 +415,30 @@
     }
 
     (function initScrollReveal() {
-      const blocks = document.querySelectorAll('.reveal-block');
+      const blocks = document.querySelectorAll('.reveal-rise');
       if (!blocks.length) return;
 
       const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      if (prefersReducedMotion) {
         blocks.forEach(function (el) { el.classList.add('is-visible'); });
         return;
       }
 
-      const observer = new IntersectionObserver(
-        function (entries, obs) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              obs.unobserve(entry.target);
-            }
-          });
-        },
-        { rootMargin: '0px 0px -30px 0px', threshold: 0.06 }
-      );
+      function checkVisible() {
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        blocks.forEach(function (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh * 0.92 && rect.bottom > 0) {
+            el.classList.add('is-visible');
+          } else if (rect.top >= vh * 0.98) {
+            el.classList.remove('is-visible');
+          }
+        });
+      }
 
-      blocks.forEach(function (el) {
-        if (!el.classList.contains('is-visible')) observer.observe(el);
-      });
+      window.addEventListener('scroll', checkVisible, { passive: true });
+      window.addEventListener('resize', checkVisible, { passive: true });
+      checkVisible();
     })();
   </script>
 </body>
