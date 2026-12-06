@@ -56,7 +56,7 @@
       margin: 0;
       font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
       color: #0B213D;
-      background-color: #FFFFFF;
+      background-color: #FAFBFD;
       line-height: 1.8;
       letter-spacing: -0.01em;
       overflow-x: clip;
@@ -84,31 +84,42 @@
     .border-brand-gold { border-color: #C5A059; }
     .border-brand-gold-light { border-color: #E8CF84; }
 
-    /* 横幅いっぱいにスーッと伸びるゴールドライン */
-    .gold-rule-full {
-      width: 100%;
-      height: 1px;
-      background: linear-gradient(90deg, #A67C2E 0%, #D4AF37 35%, rgba(212, 175, 55, 0.25) 85%, rgba(212, 175, 55, 0) 100%);
-      transform-origin: left center;
-      transform: scaleX(0);
-      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.1s;
+    /* 高品質で読みやすい背面トーン（メリハリ設計） */
+    .surface-pure {
+      background-color: #FFFFFF;
     }
-    .section-fade.is-visible .gold-rule-full,
-    .hero-fade.is-visible .gold-rule-full {
-      transform: scaleX(1);
+    .surface-slate-mist {
+      background: linear-gradient(180deg, #F4F7FB 0%, #EEF3F9 100%);
+    }
+    .surface-ivory-gold {
+      background: linear-gradient(180deg, #FCFBF7 0%, #F7F4EB 100%);
+    }
+    .surface-navy-accent {
+      background:
+        radial-gradient(circle at 88% 15%, rgba(212, 175, 55, 0.16) 0%, rgba(11, 33, 61, 0) 45%),
+        linear-gradient(135deg, #061326 0%, #0B213D 60%, #133159 100%);
+      color: #FFFFFF;
     }
 
-    /* モダンで奥行きのあるファーストビュー背景 */
+    /* ファーストビュー背景 */
     .hero-bg {
       background:
-        radial-gradient(circle at 84% 18%, rgba(212, 175, 55, 0.2) 0%, rgba(11, 33, 61, 0) 48%),
-        radial-gradient(circle at 15% 88%, rgba(30, 74, 128, 0.35) 0%, rgba(6, 19, 38, 0) 55%),
+        radial-gradient(circle at 84% 18%, rgba(212, 175, 55, 0.22) 0%, rgba(11, 33, 61, 0) 48%),
+        radial-gradient(circle at 15% 88%, rgba(30, 74, 128, 0.38) 0%, rgba(6, 19, 38, 0) 55%),
         linear-gradient(135deg, #061326 0%, #0B213D 55%, #133159 100%);
     }
 
-    /* 現代的な余白トーン（交互のパキッとした色切り替えを避けた上品なニュアンス） */
-    .surface-soft {
-      background: linear-gradient(180deg, rgba(243, 246, 250, 0.55) 0%, rgba(255, 255, 255, 0.9) 100%);
+    /* 横幅いっぱいにスーッと伸びるゴールドライン */
+    .gold-rule-full {
+      width: 100%;
+      height: 1.5px;
+      background: linear-gradient(90deg, #A67C2E 0%, #D4AF37 32%, rgba(212, 175, 55, 0.28) 85%, rgba(212, 175, 55, 0) 100%);
+      transform-origin: left center;
+      transform: scaleX(0);
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.12s;
+    }
+    .is-visible .gold-rule-full {
+      transform: scaleX(1);
     }
 
     /* ボタン・カードの上品な反応 */
@@ -142,15 +153,15 @@
     }
     .elegant-card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 14px 28px -10px rgba(11, 33, 61, 0.12);
-      border-color: rgba(197, 160, 89, 0.65);
+      box-shadow: 0 14px 28px -10px rgba(11, 33, 61, 0.14);
+      border-color: rgba(197, 160, 89, 0.75);
     }
 
     .tab-active {
       background-color: #0B213D !important;
       color: #FFFFFF !important;
       border-color: #0B213D !important;
-      box-shadow: 0 4px 12px -2px rgba(11, 33, 61, 0.22);
+      box-shadow: 0 4px 12px -2px rgba(11, 33, 61, 0.24);
     }
 
     .tab-inactive {
@@ -173,30 +184,31 @@
       transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    /* セクション（ページのかたまり）単位で0.5秒かけて滑らかにフェードイン */
-    .section-fade {
+    /* 項目ごとに少し遅れめで0.5秒かけてフェードイン */
+    .item-fade {
       opacity: 0;
-      transform: translateY(14px);
+      transform: translateY(16px);
       transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .section-fade.is-visible {
+    .item-fade.is-visible {
       opacity: 1;
       transform: translateY(0);
     }
 
-    .hero-fade {
-      opacity: 0;
-      transform: translateY(10px);
-      transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .hero-fade.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    /* 少し余裕を持たせた順番遅延（0.09s刻み） */
+    .delay-1 { transition-delay: 0.08s; }
+    .delay-2 { transition-delay: 0.17s; }
+    .delay-3 { transition-delay: 0.26s; }
+    .delay-4 { transition-delay: 0.35s; }
+    .delay-5 { transition-delay: 0.44s; }
+    .delay-6 { transition-delay: 0.53s; }
+    .delay-7 { transition-delay: 0.62s; }
+    .delay-8 { transition-delay: 0.71s; }
+    .delay-9 { transition-delay: 0.80s; }
+    .delay-10 { transition-delay: 0.89s; }
 
     @media (prefers-reduced-motion: reduce) {
-      .section-fade,
-      .hero-fade {
+      .item-fade {
         opacity: 1;
         transform: none;
         transition: none;
@@ -211,7 +223,7 @@
     }
   </style>
 </head>
-<body class="antialiased bg-white text-brand-navy">
+<body class="antialiased text-brand-navy">
 
   <!-- =====================================================================
        HEADER NAVIGATION
@@ -281,11 +293,11 @@
     <!-- =====================================================================
          1. トップページ（FIRST VIEW）
     ===================================================================== -->
-    <section class="hero-bg text-white py-16 sm:py-24 lg:py-28 relative overflow-hidden">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 hero-fade is-visible">
+    <section class="hero-bg text-white py-16 sm:py-24 lg:py-28 relative overflow-hidden is-visible">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <!-- Left Copy -->
-          <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+          <div class="lg:col-span-7 space-y-5 sm:space-y-6 item-fade delay-1 is-visible">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-brand-gold-light/50 text-brand-gold-pale text-xs sm:text-sm font-medium">
               <span class="w-2 h-2 rounded-full bg-amber-400 shrink-0"></span>
               <span>鹿児島県霧島市拠点｜経営・技術戦略アドバイザー J-pear</span>
@@ -365,9 +377,9 @@
           </div>
 
           <!-- Right Brand & Philosophy Card -->
-          <div class="lg:col-span-5">
+          <div class="lg:col-span-5 item-fade delay-3 is-visible">
             <div class="rounded-2xl bg-white text-brand-navy p-6 sm:p-7 shadow-2xl border border-brand-gold-light space-y-5">
-              <div class="rounded-xl bg-gradient-to-b from-white to-slate-50/80 p-5 border border-brand-gold-light/80 shadow-inner">
+              <div class="rounded-xl bg-gradient-to-b from-white to-slate-50/90 p-5 border border-brand-gold-light/80 shadow-inner">
                 <div class="flex items-center justify-between gap-2 mb-2">
                   <span class="inline-block text-[10px] sm:text-xs font-bold tracking-widest text-brand-gold-dark uppercase">ADVISOR</span>
                   <span class="px-2.5 py-0.5 rounded-md bg-brand-navy text-brand-gold-light text-[11px] font-bold">経営・技術戦略アドバイザー</span>
@@ -399,7 +411,7 @@
                 </div>
               </div>
 
-              <div class="rounded-xl bg-[#F8FAFC] border border-slate-200/90 p-4 space-y-2.5">
+              <div class="rounded-xl bg-[#F4F7FB] border border-slate-200/90 p-4 space-y-2.5">
                 <p class="text-xs font-bold text-brand-gold-dark">5つの視点から会社全体を整理</p>
                 <div class="flex flex-wrap gap-1.5">
                   <span class="px-2.5 py-1 rounded-md bg-brand-navy text-white text-xs font-bold">人</span>
@@ -421,9 +433,9 @@
     <!-- =====================================================================
          2. J-pearのコンセプト (#concept)
     ===================================================================== -->
-    <section id="concept" class="py-20 sm:py-28 bg-white section-fade">
+    <section id="concept" class="py-20 sm:py-28 surface-pure">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="space-y-4 mb-12">
+        <div class="space-y-4 mb-12 item-fade delay-1">
           <p class="text-xs font-bold tracking-widest text-brand-gold-dark uppercase">02. CONCEPT</p>
           <h2 class="font-heading text-2xl sm:text-3xl font-bold text-brand-navy leading-snug">
             経営者と同じ目線で、会社の未来を考える。
@@ -432,7 +444,7 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          <div class="lg:col-span-7 space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
+          <div class="lg:col-span-7 space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed item-fade delay-2">
             <p>
               経営者は、会社の将来、社員の生活、お客様や取引先との関係など、さまざまな責任を担っています。
             </p>
@@ -452,9 +464,9 @@
             </div>
           </div>
 
-          <!-- 5つの姿勢 -->
-          <div class="lg:col-span-5 rounded-2xl surface-soft border border-slate-200/80 p-6 sm:p-7 space-y-4">
-            <h3 class="font-heading text-lg font-bold text-brand-navy border-b border-slate-200/80 pb-3">
+          <!-- 5つの姿勢（メリハリのある上質な背面＋遅れフェードイン） -->
+          <div class="lg:col-span-5 rounded-2xl surface-ivory-gold border border-amber-200/80 border-t-4 border-t-[#C5A059] p-6 sm:p-7 shadow-sm space-y-4 item-fade delay-4">
+            <h3 class="font-heading text-lg font-bold text-brand-navy border-b border-amber-200/80 pb-3">
               J-pearが大切にする5つの姿勢
             </h3>
             <ol class="space-y-3 text-sm text-brand-navy">
@@ -487,9 +499,9 @@
     <!-- =====================================================================
          3. 経営者の悩み・経営課題 (#challenges)
     ===================================================================== -->
-    <section id="challenges" class="py-20 sm:py-28 surface-soft section-fade">
+    <section id="challenges" class="py-20 sm:py-28 surface-slate-mist">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="space-y-4 mb-8">
+        <div class="space-y-4 mb-8 item-fade delay-1">
           <p class="text-xs font-bold tracking-widest text-brand-gold-dark uppercase">03. FIVE CHALLENGES</p>
           <h2 class="font-heading text-2xl sm:text-3xl font-bold text-brand-navy leading-snug">
             経営者の悩み｜会社が抱える5つの経営課題
@@ -501,7 +513,7 @@
         </div>
 
         <!-- 5分類 Filter Tabs -->
-        <div class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="5つの経営課題フィルター">
+        <div class="flex flex-wrap gap-2 mb-8 item-fade delay-2" role="tablist" aria-label="5つの経営課題フィルター">
           <button
             type="button"
             onclick="filterChallenges('all', this)"
@@ -546,10 +558,10 @@
           </button>
         </div>
 
-        <!-- 5 Cards Grid -->
+        <!-- 5 Cards Grid（項目ごとに異なる上品な背面＋少し遅れめのフェードイン） -->
         <div id="challenge-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- 1. 人（濃紺） -->
-          <div data-domain="hito" class="challenge-card elegant-card rounded-2xl bg-white p-6 border border-slate-200/90 border-t-4 border-t-[#0B213D] shadow-sm flex flex-col justify-between space-y-5">
+          <!-- 1. 人（濃紺アクセント・淡いネイビー背面） -->
+          <div data-domain="hito" class="challenge-card elegant-card item-fade delay-1 rounded-2xl bg-[#F8FAFC] p-6 border border-slate-200/90 border-t-4 border-t-[#0B213D] shadow-sm flex flex-col justify-between space-y-5">
             <div class="space-y-4">
               <div class="flex items-center justify-between gap-2">
                 <span class="px-3 py-1 rounded-lg bg-brand-navy text-brand-gold-light text-xs font-bold">1. 人</span>
@@ -564,7 +576,7 @@
                 <li>・技術や技能の継承が進まない。</li>
                 <li>・社員同士の連携がうまくいかない。</li>
               </ul>
-              <div class="pt-3 border-t border-slate-100">
+              <div class="pt-3 border-t border-slate-200/80">
                 <p class="text-xs font-bold text-brand-navy mb-1.5">相談テーマ</p>
                 <p class="text-xs text-slate-700 leading-relaxed">
                   人材育成／次世代リーダー・後継者育成／組織づくり／技能継承／多能工化／役割分担
@@ -574,18 +586,18 @@
             <button
               type="button"
               onclick="selectChallengeForInquiry('1. 人（人材・組織・後継者）', '人材・組織づくり')"
-              class="w-full py-2.5 px-4 rounded-xl bg-slate-100 hover:bg-brand-navy hover:text-white text-brand-navy text-xs font-bold transition"
+              class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-brand-navy hover:text-white border border-slate-300 text-brand-navy text-xs font-bold transition"
             >
               「人」の課題について相談する →
             </button>
           </div>
 
-          <!-- 2. 物（深緑） -->
-          <div data-domain="mono" class="challenge-card elegant-card rounded-2xl bg-white p-6 border border-slate-200/90 border-t-4 border-t-emerald-800 shadow-sm flex flex-col justify-between space-y-5">
+          <!-- 2. 物（深緑アクセント・ごく淡いエメラルド背面） -->
+          <div data-domain="mono" class="challenge-card elegant-card item-fade delay-2 rounded-2xl bg-[#F5FAF7] p-6 border border-emerald-900/15 border-t-4 border-t-emerald-800 shadow-sm flex flex-col justify-between space-y-5">
             <div class="space-y-4">
               <div class="flex items-center justify-between gap-2">
                 <span class="px-3 py-1 rounded-lg bg-emerald-800 text-emerald-50 text-xs font-bold">2. 物</span>
-                <span class="text-xs font-semibold text-slate-600">技術・商品・設備</span>
+                <span class="text-xs font-semibold text-emerald-950/80">技術・商品・設備</span>
               </div>
               <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <li>・自社の技術を十分に活かせていない。</li>
@@ -595,7 +607,7 @@
                 <li>・設備を十分に活用できていない。</li>
                 <li>・新しい事業機会を見つけたい。</li>
               </ul>
-              <div class="pt-3 border-t border-slate-100">
+              <div class="pt-3 border-t border-emerald-900/10">
                 <p class="text-xs font-bold text-emerald-900 mb-1.5">相談テーマ</p>
                 <p class="text-xs text-slate-700 leading-relaxed">
                   技術戦略／自社技術の整理と活用／新商品・サービスの企画／設計・開発に関する助言／設備の活用／付加価値の向上
@@ -605,18 +617,18 @@
             <button
               type="button"
               onclick="selectChallengeForInquiry('2. 物（技術・商品・設備）', '技術戦略・商品開発')"
-              class="w-full py-2.5 px-4 rounded-xl bg-emerald-50/80 hover:bg-emerald-800 hover:text-white text-emerald-950 text-xs font-bold transition"
+              class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-emerald-800 hover:text-white border border-emerald-800/25 text-emerald-950 text-xs font-bold transition"
             >
               「物」の課題について相談する →
             </button>
           </div>
 
-          <!-- 3. 金（琥珀） -->
-          <div data-domain="kane" class="challenge-card elegant-card rounded-2xl bg-white p-6 border border-slate-200/90 border-t-4 border-t-amber-700 shadow-sm flex flex-col justify-between space-y-5">
+          <!-- 3. 金（琥珀アクセント・ごく淡いウォームゴールド背面） -->
+          <div data-domain="kane" class="challenge-card elegant-card item-fade delay-3 rounded-2xl bg-[#FCF9F2] p-6 border border-amber-800/15 border-t-4 border-t-amber-700 shadow-sm flex flex-col justify-between space-y-5">
             <div class="space-y-4">
               <div class="flex items-center justify-between gap-2">
                 <span class="px-3 py-1 rounded-lg bg-amber-700 text-amber-50 text-xs font-bold">3. 金</span>
-                <span class="text-xs font-semibold text-slate-600">利益・収益・投資</span>
+                <span class="text-xs font-semibold text-amber-950/80">利益・収益・投資</span>
               </div>
               <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <li>・売上はあるのに利益が残らない。</li>
@@ -625,7 +637,7 @@
                 <li>・設備投資の判断に迷っている。</li>
                 <li>・新商品や新事業の収益性を考えたい。</li>
               </ul>
-              <div class="pt-3 border-t border-slate-100">
+              <div class="pt-3 border-t border-amber-800/10">
                 <p class="text-xs font-bold text-amber-900 mb-1.5">相談テーマ</p>
                 <p class="text-xs text-slate-700 leading-relaxed">
                   利益に関する課題の整理／原価や業務ロスの見直し／付加価値の向上／新商品や新事業の可能性／投資や事業展開の方向性
@@ -635,18 +647,18 @@
             <button
               type="button"
               onclick="selectChallengeForInquiry('3. 金（利益・収益・投資）', '経営戦略・事業の方向性')"
-              class="w-full py-2.5 px-4 rounded-xl bg-amber-50/90 hover:bg-amber-700 hover:text-white text-amber-950 text-xs font-bold transition"
+              class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-amber-700 hover:text-white border border-amber-800/25 text-amber-950 text-xs font-bold transition"
             >
               「金」の課題について相談する →
             </button>
           </div>
 
-          <!-- 4. 時間（スレートブルー） -->
-          <div data-domain="jikan" class="challenge-card elegant-card rounded-2xl bg-white p-6 border border-slate-200/90 border-t-4 border-t-sky-800 shadow-sm flex flex-col justify-between space-y-5">
+          <!-- 4. 時間（スレートブルーアクセント・ごく淡いブルー背面） -->
+          <div data-domain="jikan" class="challenge-card elegant-card item-fade delay-4 rounded-2xl bg-[#F4F8FC] p-6 border border-sky-900/15 border-t-4 border-t-sky-800 shadow-sm flex flex-col justify-between space-y-5">
             <div class="space-y-4">
               <div class="flex items-center justify-between gap-2">
                 <span class="px-3 py-1 rounded-lg bg-sky-800 text-sky-50 text-xs font-bold">4. 時間</span>
-                <span class="text-xs font-semibold text-slate-600">効率・生産性・業務改善</span>
+                <span class="text-xs font-semibold text-sky-950/80">効率・生産性・業務改善</span>
               </div>
               <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <li>・社長が日常業務に追われている。</li>
@@ -657,7 +669,7 @@
                 <li>・業務の効率や生産性を高めたい。</li>
                 <li>・DXを進めたいが、何から始めればよいか分からない。</li>
               </ul>
-              <div class="pt-3 border-t border-slate-100">
+              <div class="pt-3 border-t border-sky-900/10">
                 <p class="text-xs font-bold text-sky-900 mb-1.5">相談テーマ</p>
                 <p class="text-xs text-slate-700 leading-relaxed">
                   業務プロセスの見直し／標準化／5S／ムダや手戻りの削減／仕事の重複の見直し／多能工化／生産性向上／DX
@@ -667,18 +679,18 @@
             <button
               type="button"
               onclick="selectChallengeForInquiry('4. 時間（効率・生産性・業務改善）', '業務改善・生産性向上')"
-              class="w-full py-2.5 px-4 rounded-xl bg-sky-50/90 hover:bg-sky-800 hover:text-white text-sky-950 text-xs font-bold transition"
+              class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-sky-800 hover:text-white border border-sky-900/25 text-sky-950 text-xs font-bold transition"
             >
               「時間」の課題について相談する →
             </button>
           </div>
 
-          <!-- 5. 情報（ロイヤルインディゴ） -->
-          <div data-domain="joho" class="challenge-card elegant-card rounded-2xl bg-white p-6 border border-slate-200/90 border-t-4 border-t-indigo-900 shadow-sm flex flex-col justify-between space-y-5">
+          <!-- 5. 情報（ロイヤルインディゴアクセント・ごく淡いインディゴ背面） -->
+          <div data-domain="joho" class="challenge-card elegant-card item-fade delay-5 rounded-2xl bg-[#F6F6FC] p-6 border border-indigo-950/15 border-t-4 border-t-indigo-900 shadow-sm flex flex-col justify-between space-y-5">
             <div class="space-y-4">
               <div class="flex items-center justify-between gap-2">
                 <span class="px-3 py-1 rounded-lg bg-indigo-900 text-indigo-50 text-xs font-bold">5. 情報</span>
-                <span class="text-xs font-semibold text-slate-600">市場・顧客・技術・データ</span>
+                <span class="text-xs font-semibold text-indigo-950/80">市場・顧客・技術・データ</span>
               </div>
               <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <li>・市場の変化を十分に把握できていない。</li>
@@ -688,7 +700,7 @@
                 <li>・社員間の情報共有が不足している。</li>
                 <li>・データを経営判断に活用できていない。</li>
               </ul>
-              <div class="pt-3 border-t border-slate-100">
+              <div class="pt-3 border-t border-indigo-950/10">
                 <p class="text-xs font-bold text-indigo-950 mb-1.5">相談テーマ</p>
                 <p class="text-xs text-slate-700 leading-relaxed">
                   市場や顧客ニーズの把握／自社の強みや競合環境の整理／技術・業界情報の活用／社内ノウハウの共有／データの活用／経営判断に必要な情報の整理
@@ -698,7 +710,7 @@
             <button
               type="button"
               onclick="selectChallengeForInquiry('5. 情報（市場・顧客・技術・データ）', '経営戦略・事業の方向性')"
-              class="w-full py-2.5 px-4 rounded-xl bg-indigo-50/90 hover:bg-indigo-900 hover:text-white text-indigo-950 text-xs font-bold transition"
+              class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-indigo-900 hover:text-white border border-indigo-950/25 text-indigo-950 text-xs font-bold transition"
             >
               「情報」の課題について相談する →
             </button>
@@ -706,7 +718,7 @@
         </div>
 
         <!-- 5分類まとめ文 -->
-        <div class="mt-8 rounded-2xl bg-white border border-slate-200/80 border-l-2 border-l-[#C5A059] p-5 sm:p-6 shadow-sm">
+        <div class="mt-8 rounded-2xl bg-white border border-slate-200/90 border-l-4 border-l-[#0B213D] p-5 sm:p-6 shadow-sm item-fade delay-6">
           <p class="text-sm sm:text-base text-brand-navy leading-relaxed">
             会社の課題は、一つの分野だけで解決できるとは限りません。人材、技術、利益、時間、情報。それぞれが関係し合っています。J-pearは、5つの視点から会社全体を見て、課題のつながりや優先順位を一緒に考えます。
           </p>
@@ -717,9 +729,9 @@
     <!-- =====================================================================
          4. J-pearの相談・助言領域 (#domains)
     ===================================================================== -->
-    <section id="domains" class="py-20 sm:py-28 bg-white section-fade">
+    <section id="domains" class="py-20 sm:py-28 surface-pure">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="space-y-4 mb-12">
+        <div class="space-y-4 mb-12 item-fade delay-1">
           <p class="text-xs font-bold tracking-widest text-brand-gold-dark uppercase">04. ADVISORY DOMAINS</p>
           <h2 class="font-heading text-2xl sm:text-3xl font-bold text-brand-navy leading-snug">
             J-pearの相談・助言領域：4つの視点から方向性を一緒に考えます
@@ -731,8 +743,8 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
-          <!-- 1. 経営戦略・事業の方向性 -->
-          <div class="elegant-card rounded-2xl border border-slate-200/90 bg-white p-7 shadow-sm flex flex-col justify-between space-y-6">
+          <!-- 1. 経営戦略・事業の方向性（上品な淡ネイビー背面） -->
+          <div class="elegant-card item-fade delay-1 rounded-2xl border border-slate-200/90 bg-[#F5F8FC] p-7 shadow-sm flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center gap-3">
                 <span class="w-10 h-10 rounded-xl bg-brand-navy text-brand-gold-light font-heading font-bold flex items-center justify-center shrink-0">01</span>
@@ -741,7 +753,7 @@
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 会社の将来構想や優先順位を整理し、持続的な事業展開に向けた方向性を一緒に考えます。
               </p>
-              <ul class="space-y-1.5 text-xs sm:text-sm text-brand-navy pt-2 border-t border-slate-100">
+              <ul class="space-y-1.5 text-xs sm:text-sm text-brand-navy pt-2 border-t border-slate-200/80">
                 <li>・会社の将来構想</li>
                 <li>・経営課題の整理</li>
                 <li>・自社の強みや競争力</li>
@@ -749,13 +761,13 @@
                 <li>・経営判断に必要な情報の整理</li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('経営戦略・事業の方向性')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition">
+            <a href="#contact" onclick="presetConsultationType('経営戦略・事業の方向性')" class="inline-flex items-center justify-center w-full py-3 rounded-xl bg-white border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition">
               経営戦略・事業の方向性について相談する
             </a>
           </div>
 
-          <!-- 2. 人材・組織づくり -->
-          <div class="elegant-card rounded-2xl border border-slate-200/90 bg-white p-7 shadow-sm flex flex-col justify-between space-y-6">
+          <!-- 2. 人材・組織づくり（上品なウォームアイボリー背面） -->
+          <div class="elegant-card item-fade delay-2 rounded-2xl border border-amber-200/80 bg-[#FCFBF7] p-7 shadow-sm flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center gap-3">
                 <span class="w-10 h-10 rounded-xl bg-brand-navy text-brand-gold-light font-heading font-bold flex items-center justify-center shrink-0">02</span>
@@ -764,7 +776,7 @@
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 人が育ち、役割分担と連携が機能する組織づくりの方向性を一緒に考えます。
               </p>
-              <ul class="space-y-1.5 text-xs sm:text-sm text-brand-navy pt-2 border-t border-slate-100">
+              <ul class="space-y-1.5 text-xs sm:text-sm text-brand-navy pt-2 border-t border-amber-200/70">
                 <li>・人材育成</li>
                 <li>・次世代リーダー育成</li>
                 <li>・後継者育成</li>
@@ -773,13 +785,13 @@
                 <li>・役割分担と連携</li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('人材・組織づくり')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition">
+            <a href="#contact" onclick="presetConsultationType('人材・組織づくり')" class="inline-flex items-center justify-center w-full py-3 rounded-xl bg-white border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition">
               人材・組織づくりについて相談する
             </a>
           </div>
 
-          <!-- 3. 技術戦略・商品開発 -->
-          <div class="elegant-card rounded-2xl border border-slate-200/90 bg-white p-7 shadow-sm flex flex-col justify-between space-y-6">
+          <!-- 3. 技術戦略・商品開発（上品なウォームアイボリー背面） -->
+          <div class="elegant-card item-fade delay-3 rounded-2xl border border-amber-200/80 bg-[#FCFBF7] p-7 shadow-sm flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center gap-3">
                 <span class="w-10 h-10 rounded-xl bg-brand-navy text-brand-gold-light font-heading font-bold flex items-center justify-center shrink-0">03</span>
@@ -788,7 +800,7 @@
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 自社ならではの技術や現場ノウハウ、商品・サービスの強みを活かし、付加価値向上に向けた方向性を一緒に考えます。
               </p>
-              <ul class="space-y-1.5 text-xs sm:text-sm text-brand-navy pt-2 border-t border-slate-100">
+              <ul class="space-y-1.5 text-xs sm:text-sm text-brand-navy pt-2 border-t border-amber-200/70">
                 <li>・技術や設計に関する助言</li>
                 <li>・自社技術の活用</li>
                 <li>・新商品・サービスの企画</li>
@@ -796,13 +808,13 @@
                 <li>・付加価値の向上</li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('技術戦略・商品開発')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition">
+            <a href="#contact" onclick="presetConsultationType('技術戦略・商品開発')" class="inline-flex items-center justify-center w-full py-3 rounded-xl bg-white border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition">
               技術戦略・商品開発について相談する
             </a>
           </div>
 
-          <!-- 4. 業務改善・生産性向上 -->
-          <div class="elegant-card rounded-2xl border border-slate-200/90 bg-white p-7 shadow-sm flex flex-col justify-between space-y-6">
+          <!-- 4. 業務改善・生産性向上（上品な淡ネイビー背面） -->
+          <div class="elegant-card item-fade delay-4 rounded-2xl border border-slate-200/90 bg-[#F5F8FC] p-7 shadow-sm flex flex-col justify-between space-y-6">
             <div class="space-y-4">
               <div class="flex items-center gap-3">
                 <span class="w-10 h-10 rounded-xl bg-brand-navy text-brand-gold-light font-heading font-bold flex items-center justify-center shrink-0">04</span>
@@ -811,7 +823,7 @@
               <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 現場や事務の進め方を見直し、ムダや手戻りを減らす改善の方向性を一緒に考えます。
               </p>
-              <ul class="space-y-1.5 text-xs sm:text-sm text-brand-navy pt-2 border-t border-slate-100">
+              <ul class="space-y-1.5 text-xs sm:text-sm text-brand-navy pt-2 border-t border-slate-200/80">
                 <li>・TPS</li>
                 <li>・5S</li>
                 <li>・標準化</li>
@@ -822,7 +834,7 @@
                 <li>・DX</li>
               </ul>
             </div>
-            <a href="#contact" onclick="presetConsultationType('業務改善・生産性向上')" class="inline-flex items-center justify-center w-full py-3 rounded-xl border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition">
+            <a href="#contact" onclick="presetConsultationType('業務改善・生産性向上')" class="inline-flex items-center justify-center w-full py-3 rounded-xl bg-white border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition">
               業務改善・生産性向上について相談する
             </a>
           </div>
@@ -831,13 +843,13 @@
     </section>
 
     <!-- =====================================================================
-         5. ご相談の進め方 (#flow)
+         5. ご相談の進め方 (#flow) — メリハリのある深い濃紺ステージ
     ===================================================================== -->
-    <section id="flow" class="py-20 sm:py-28 surface-soft section-fade">
+    <section id="flow" class="py-20 sm:py-28 surface-navy-accent">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="space-y-4 mb-12">
-          <p class="text-xs font-bold tracking-widest text-brand-gold-dark uppercase">05. CONSULTATION FLOW</p>
-          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-brand-navy leading-snug">
+        <div class="space-y-4 mb-12 item-fade delay-1">
+          <p class="text-xs font-bold tracking-widest text-brand-gold-light uppercase">05. CONSULTATION FLOW</p>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-white leading-snug">
             まずは、話をすることから始めましょう。
           </h2>
           <div class="gold-rule-full"></div>
@@ -845,7 +857,7 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <!-- Step 1 -->
-          <div class="elegant-card rounded-2xl bg-white border border-slate-200/90 p-6 shadow-sm space-y-3">
+          <div class="elegant-card item-fade delay-1 rounded-2xl bg-white text-brand-navy border border-brand-gold-light/60 p-6 shadow-lg space-y-3">
             <span class="inline-block px-3 py-1 rounded-lg bg-brand-navy text-brand-gold-light text-xs font-bold">STEP 01</span>
             <h3 class="font-heading text-lg font-bold text-brand-navy">1. お問い合わせ</h3>
             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -854,7 +866,7 @@
           </div>
 
           <!-- Step 2 -->
-          <div class="elegant-card rounded-2xl bg-white border border-slate-200/90 p-6 shadow-sm space-y-3">
+          <div class="elegant-card item-fade delay-2 rounded-2xl bg-white text-brand-navy border border-brand-gold-light/60 p-6 shadow-lg space-y-3">
             <span class="inline-block px-3 py-1 rounded-lg bg-brand-navy text-brand-gold-light text-xs font-bold">STEP 02</span>
             <h3 class="font-heading text-lg font-bold text-brand-navy">2. お話を聞く</h3>
             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -863,7 +875,7 @@
           </div>
 
           <!-- Step 3 -->
-          <div class="elegant-card rounded-2xl bg-white border border-slate-200/90 p-6 shadow-sm space-y-3">
+          <div class="elegant-card item-fade delay-3 rounded-2xl bg-white text-brand-navy border border-brand-gold-light/60 p-6 shadow-lg space-y-3">
             <span class="inline-block px-3 py-1 rounded-lg bg-brand-navy text-brand-gold-light text-xs font-bold">STEP 03</span>
             <h3 class="font-heading text-lg font-bold text-brand-navy">3. 課題を整理する</h3>
             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -872,7 +884,7 @@
           </div>
 
           <!-- Step 4 -->
-          <div class="elegant-card rounded-2xl bg-white border border-slate-200/90 p-6 shadow-sm space-y-3">
+          <div class="elegant-card item-fade delay-4 rounded-2xl bg-white text-brand-navy border border-brand-gold-light/60 p-6 shadow-lg space-y-3">
             <span class="inline-block px-3 py-1 rounded-lg bg-brand-navy text-brand-gold-light text-xs font-bold">STEP 04</span>
             <h3 class="font-heading text-lg font-bold text-brand-navy">4. 今後の方向性を考える</h3>
             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -881,8 +893,8 @@
           </div>
         </div>
 
-        <div class="mt-8 rounded-2xl bg-white border border-slate-200/80 border-l-2 border-l-[#0B213D] p-5 sm:p-6 shadow-sm">
-          <p class="text-sm sm:text-base font-medium text-brand-navy leading-relaxed">
+        <div class="mt-8 rounded-2xl bg-white/10 border border-brand-gold-light/40 p-5 sm:p-6 backdrop-blur-sm item-fade delay-5">
+          <p class="text-sm sm:text-base font-medium text-brand-gold-pale leading-relaxed">
             最初から継続的な契約を前提とするものではありません。まずはお話を伺い、対応できる内容や進め方をご説明します。
           </p>
         </div>
@@ -892,9 +904,9 @@
     <!-- =====================================================================
          6. 代表プロフィール (#profile)
     ===================================================================== -->
-    <section id="profile" class="py-20 sm:py-28 bg-white section-fade">
+    <section id="profile" class="py-20 sm:py-28 surface-pure">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="space-y-4 mb-10">
+        <div class="space-y-4 mb-10 item-fade delay-1">
           <p class="text-xs font-bold tracking-widest text-brand-gold-dark uppercase">06. PROFILE</p>
           <h2 class="font-heading text-2xl sm:text-3xl font-bold text-brand-navy leading-snug">
             代表プロフィール｜これまでの経験を、これからの中小企業の力に。
@@ -904,8 +916,8 @@
 
         <!-- 実務経験の整理 -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-10">
-          <div class="lg:col-span-5 rounded-2xl surface-soft border border-slate-200/80 p-6 sm:p-7 space-y-4">
-            <h3 class="font-heading text-lg font-bold text-brand-navy border-b border-slate-200/80 pb-3">
+          <div class="lg:col-span-5 rounded-2xl surface-slate-mist border border-slate-200/90 border-t-4 border-t-[#0B213D] p-6 sm:p-7 space-y-4 shadow-sm item-fade delay-2">
+            <h3 class="font-heading text-lg font-bold text-brand-navy border-b border-slate-200 pb-3">
               会社員時代の実務経験
             </h3>
             <ul class="space-y-2.5 text-xs sm:text-sm text-brand-navy leading-relaxed">
@@ -941,7 +953,7 @@
           </div>
 
           <!-- J-pearを始めた理由 -->
-          <div class="lg:col-span-7 rounded-2xl bg-white border border-slate-200/90 p-6 sm:p-8 shadow-sm space-y-4">
+          <div class="lg:col-span-7 rounded-2xl surface-ivory-gold border border-amber-200/80 border-t-4 border-t-[#C5A059] p-6 sm:p-8 shadow-sm space-y-4 item-fade delay-4">
             <h3 class="font-heading text-lg sm:text-xl font-bold text-brand-navy">
               これまでの経験を、これからの中小企業の力に。
             </h3>
@@ -966,7 +978,7 @@
         </div>
 
         <!-- 屋号・所在地情報 -->
-        <div class="rounded-2xl bg-gradient-to-r from-[#061326] via-[#0B213D] to-[#133159] text-white p-6 sm:p-8 border border-brand-gold-light/50 shadow-md">
+        <div class="rounded-2xl bg-gradient-to-r from-[#061326] via-[#0B213D] to-[#133159] text-white p-6 sm:p-8 border border-brand-gold-light/50 shadow-md item-fade delay-5">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-4 mb-5 border-b border-white/15">
             <h3 class="font-heading text-lg font-bold text-brand-gold-light">概要</h3>
             <span class="text-xs text-slate-300">経営・技術戦略アドバイザー</span>
@@ -995,9 +1007,9 @@
     <!-- =====================================================================
          7. よくある質問（FAQ） (#faq)
     ===================================================================== -->
-    <section id="faq" class="py-20 sm:py-28 surface-soft section-fade">
+    <section id="faq" class="py-20 sm:py-28 surface-slate-mist">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="space-y-4 mb-10">
+        <div class="space-y-4 mb-10 item-fade delay-1">
           <p class="text-xs font-bold tracking-widest text-brand-gold-dark uppercase">07. FAQ</p>
           <h2 class="font-heading text-2xl sm:text-3xl font-bold text-brand-navy">
             よくある質問
@@ -1006,7 +1018,7 @@
         </div>
 
         <div class="space-y-3.5">
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-1 rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. どのようなことを相談できますか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
@@ -1016,17 +1028,17 @@
             </p>
           </details>
 
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-2 rounded-2xl border border-slate-200/90 bg-[#FCFBF7] p-5 sm:p-6 open:bg-white open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. 製造業以外でも相談できますか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
             </summary>
-            <p class="mt-3 pt-3 border-t border-slate-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <p class="mt-3 pt-3 border-t border-amber-200/60 text-xs sm:text-sm text-slate-700 leading-relaxed">
               はい、ご相談いただけます。製造業のほか、建設・土木、不動産、農業、水産、運輸、サービス業など幅広い業種に対応しています。仕事の進め方の見直しや役割分担、人材・組織づくり、事業計画の整理など、業種を問わずお話しいただけます。
             </p>
           </details>
 
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-3 rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. 人材不足や後継者問題について相談できますか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
@@ -1036,17 +1048,17 @@
             </p>
           </details>
 
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-4 rounded-2xl border border-slate-200/90 bg-[#FCFBF7] p-5 sm:p-6 open:bg-white open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. 新商品や新サービスの開発について相談できますか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
             </summary>
-            <p class="mt-3 pt-3 border-t border-slate-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <p class="mt-3 pt-3 border-t border-amber-200/60 text-xs sm:text-sm text-slate-700 leading-relaxed">
               はい、ご相談いただけます。自社の強みや既存技術・現場ノウハウの棚卸し、新商品・新サービスのアイデア整理、収益性や進め方の検討など、初期段階から一緒に考えます。
             </p>
           </details>
 
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-5 rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. 技術・設計や業務改善について相談できますか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
@@ -1056,17 +1068,17 @@
             </p>
           </details>
 
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-6 rounded-2xl border border-slate-200/90 bg-[#FCFBF7] p-5 sm:p-6 open:bg-white open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. 役員や幹部社員からの相談もできますか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
             </summary>
-            <p class="mt-3 pt-3 border-t border-slate-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <p class="mt-3 pt-3 border-t border-amber-200/60 text-xs sm:text-sm text-slate-700 leading-relaxed">
               はい、経営者様と連携のうえ、役員や幹部社員の皆様からのご相談にも対応いたします。社内の認識合わせや現場課題の整理に役立てていただけます。
             </p>
           </details>
 
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-7 rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. 相談内容が整理できていなくても大丈夫ですか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
@@ -1076,17 +1088,17 @@
             </p>
           </details>
 
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-8 rounded-2xl border border-slate-200/90 bg-[#FCFBF7] p-5 sm:p-6 open:bg-white open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. 継続的に相談することもできますか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
             </summary>
-            <p class="mt-3 pt-3 border-t border-slate-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <p class="mt-3 pt-3 border-t border-amber-200/60 text-xs sm:text-sm text-slate-700 leading-relaxed">
               はい、可能です。まずはお話を伺ったうえで、単発のご相談から継続的な対話・助言まで、貴社の状況やご希望に合わせた進め方をご提案します。
             </p>
           </details>
 
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-9 rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. どの地域に対応していますか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
@@ -1096,12 +1108,12 @@
             </p>
           </details>
 
-          <details class="group rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 open:border-brand-gold/70 open:shadow-sm transition">
+          <details class="group item-fade delay-10 rounded-2xl border border-slate-200/90 bg-[#FCFBF7] p-5 sm:p-6 open:bg-white open:border-brand-gold/70 open:shadow-sm transition">
             <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-sm sm:text-base font-bold text-brand-navy">
               <span>Q. 相談料金はどのようになりますか？</span>
               <span class="faq-plus text-brand-gold-dark text-xl font-bold shrink-0">+</span>
             </summary>
-            <p class="mt-3 pt-3 border-t border-slate-100 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <p class="mt-3 pt-3 border-t border-amber-200/60 text-xs sm:text-sm text-slate-700 leading-relaxed">
               ご相談の内容や頻度、進め方によって異なります。まずはお話を伺い、対応できる範囲や進め方とあわせて丁寧にご案内いたします。
             </p>
           </details>
@@ -1112,9 +1124,9 @@
     <!-- =====================================================================
          8. お問い合わせ (#contact)
     ===================================================================== -->
-    <section id="contact" class="py-20 sm:py-28 bg-white section-fade">
+    <section id="contact" class="py-20 sm:py-28 surface-pure">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl mx-auto space-y-4 mb-10 text-center">
+        <div class="max-w-2xl mx-auto space-y-4 mb-10 text-center item-fade delay-1">
           <p class="text-xs font-bold tracking-widest text-brand-gold-dark uppercase">08. CONTACT</p>
           <h2 class="font-heading text-2xl sm:text-3xl font-bold text-brand-navy leading-snug">
             会社のこと、まずはお話を聞かせてください。
@@ -1133,7 +1145,7 @@
           </div>
         </div>
 
-        <div class="rounded-2xl bg-white p-6 sm:p-10 border border-slate-200/90 shadow-lg space-y-8">
+        <div class="rounded-2xl bg-[#F8FAFC] p-6 sm:p-10 border border-slate-200/90 border-t-4 border-t-[#0B213D] shadow-lg space-y-8 item-fade delay-3">
           <form id="jpearContactForm" class="space-y-6" novalidate>
             <!-- Honeypot Field for Bot Prevention -->
             <div class="hidden" aria-hidden="true">
@@ -1153,7 +1165,7 @@
                   name="companyName"
                   required
                   placeholder="例：〇〇株式会社"
-                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
                 />
               </div>
 
@@ -1168,7 +1180,7 @@
                   name="personName"
                   required
                   placeholder="例：山田 太郎"
-                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
                 />
               </div>
             </div>
@@ -1185,7 +1197,7 @@
                   name="roleTitle"
                   required
                   placeholder="例：代表取締役、取締役、事業部長 など"
-                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
                 />
               </div>
 
@@ -1200,7 +1212,7 @@
                   name="senderEmail"
                   required
                   placeholder="例：info@example.com"
-                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
                 />
               </div>
             </div>
@@ -1216,7 +1228,7 @@
                   id="phoneNumber"
                   name="phoneNumber"
                   placeholder="例：0995-00-0000"
-                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
                 />
               </div>
 
@@ -1254,7 +1266,7 @@
                 rows="5"
                 required
                 placeholder="気になっていることや、お話ししたいことを自由にご記入ください。"
-                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-400"
               ></textarea>
             </div>
 
@@ -1263,7 +1275,7 @@
               <label class="block text-sm font-bold text-brand-navy">
                 スパム・不正送信防止認証 <span class="text-red-600">*</span>
               </label>
-              <div class="max-w-sm rounded-xl border border-slate-300 bg-slate-50 px-4 py-3.5 shadow-sm">
+              <div class="max-w-sm rounded-xl border border-slate-300 bg-white px-4 py-3.5 shadow-sm">
                 <label class="flex items-center justify-between gap-3 cursor-pointer select-none">
                   <span class="flex items-center gap-3">
                     <input
@@ -1312,7 +1324,7 @@
               href="https://www.facebook.com/share/1CdwBjq8gQ/?mibextid=wwXIfr"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition shrink-0"
+              class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white text-xs sm:text-sm font-bold transition shrink-0"
             >
               <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
@@ -1419,6 +1431,7 @@
         const cardDomain = card.getAttribute('data-domain');
         if (domain === 'all' || cardDomain === domain) {
           card.classList.remove('hidden');
+          card.classList.add('is-visible');
         } else {
           card.classList.add('hidden');
         }
@@ -1566,15 +1579,15 @@
       });
     }
 
-    // セクション（かたまり）単位で0.5秒かけて滑らかにフェードイン
-    (function initSectionFade() {
-      const sections = document.querySelectorAll('.section-fade');
-      if (!sections.length) return;
+    // 項目ごとに少し遅れめで0.5秒かけてフェードイン＆ゴールドライン伸長
+    (function initStaggeredItemFade() {
+      const items = document.querySelectorAll('.item-fade');
+      if (!items.length) return;
 
       const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-        sections.forEach(function (sec) {
-          sec.classList.add('is-visible');
+        items.forEach(function (el) {
+          el.classList.add('is-visible');
         });
         return;
       }
@@ -1588,12 +1601,12 @@
             }
           });
         },
-        { rootMargin: '0px 0px -40px 0px', threshold: 0.06 }
+        { rootMargin: '0px 0px -30px 0px', threshold: 0.06 }
       );
 
-      sections.forEach(function (sec) {
-        if (!sec.classList.contains('is-visible')) {
-          observer.observe(sec);
+      items.forEach(function (el) {
+        if (!el.classList.contains('is-visible')) {
+          observer.observe(el);
         }
       });
     })();
