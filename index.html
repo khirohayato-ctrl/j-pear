@@ -1,839 +1,628 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>J-pear｜中小企業の経営戦略・経営改善を支える</title>
-  <meta name="description" content="J-pearは経営者のパートナー・経営・技術戦略アドバイザーとして、経営戦略から現場の変革・実行まで一貫して支援します。鹿児島・九州の訪問相談と全国オンライン相談に対応。">
-  <link rel="canonical" href="https://khirohayato-ctrl.github.io/j-pear/">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="https://khirohayato-ctrl.github.io/j-pear/" class="logo" aria-label="J-pear ホーム">
-        <svg class="logo-mark-svg" viewBox="0 0 360 110" role="img" aria-label="J-pear 正式ロゴ">
-          <defs>
-            <linearGradient id="goldArcGrad" x1="0" y1="0" x2="1" y2="0.4">
-              <stop offset="0%" stop-color="#b88918"/>
-              <stop offset="50%" stop-color="#e5c158"/>
-              <stop offset="100%" stop-color="#b88918"/>
-            </linearGradient>
-          </defs>
-          <rect width="360" height="110" fill="#ffffff"/>
-          <path d="M24 88 C115 106, 265 98, 336 44" fill="none" stroke="url(#goldArcGrad)" stroke-width="5" stroke-linecap="round"/>
-          <path d="M92 38 C178 12, 278 18, 326 42" fill="none" stroke="url(#goldArcGrad)" stroke-width="4" stroke-linecap="round"/>
-          <polygon points="326,10 331,24 345,29 331,34 326,48 321,34 307,29 321,24" fill="#d4aa38"/>
-          <text x="28" y="72" fill="#162844" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="62">J-pear</text>
-        </svg>
-      </a>
-
-      <div class="header-actions">
-        <a href="https://www.facebook.com/share/1F9vssRtiX/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="fb-link-btn">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
-          </svg>
-          <span>J-pear公式Facebookページを見る</span>
-        </a>
-      </div>
-    </div>
-
-    <!-- トップページ上帯のショートカットボタン -->
-    <nav class="top-shortcut-bar" aria-label="ページ内セクション移動">
-      <ul class="shortcut-list">
-        <li><a href="#sec-01" class="shortcut-btn">01 トップ</a></li>
-        <li><a href="#sec-02" class="shortcut-btn">02 理念・コンセプト</a></li>
-        <li><a href="#sec-03" class="shortcut-btn">03 経営課題</a></li>
-        <li><a href="#sec-04" class="shortcut-btn">04 相談・助言領域</a></li>
-        <li><a href="#sec-05" class="shortcut-btn">05 ご相談の進め方</a></li>
-        <li><a href="#sec-06" class="shortcut-btn">06 代表プロフィール</a></li>
-        <li><a href="#sec-07" class="shortcut-btn">07 よくある質問</a></li>
-        <li><a href="#sec-08" class="shortcut-btn shortcut-btn--accent">08 お問い合わせ</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <!-- =====================================================
-         01 トップページ
-         ===================================================== -->
-    <section id="sec-01" class="page-section">
-      <div class="section-inner">
-        <div class="hero-grid">
-          <div>
-            <span class="section-badge">01｜J-pear</span>
-            <p class="lead-copy">経営者の想いを、企業の成長と未来につなげる。</p>
-            <h1>中小企業の経営改善・経営戦略を支える J-pear</h1>
-            <p><strong>J-pearは、経営者のパートナーとして、経営戦略から現場の変革・実行までを一貫して支える経営・技術戦略アドバイザーです。</strong></p>
-            <p>経営者のパートナーとしての役割を担い、経営・技術・組織・現場を一貫して支援します。</p>
-            <p>人材不足や後継者育成、利益・原価の見直し、業務効率やDXなど、中小企業の課題は現場と経営の両面から整理することが重要です。</p>
-            <p>J-pearは、経営者の右腕として現状を丁寧に把握し、課題の整理から改善・戦略の方向性づくりまで一緒に考えます。鹿児島・九州の訪問相談のほか、全国オンライン相談にも対応しています。</p>
-          </div>
-
-          <div class="visual-frame">
-            <svg viewBox="0 0 640 480" role="img" aria-label="明るく清潔感のあるオフィスで経営者とアドバイザーが対話しているイラスト">
-              <defs>
-                <linearGradient id="bgOffice1" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#f4f8fd"/>
-                  <stop offset="100%" stop-color="#dce7f5"/>
-                </linearGradient>
-                <linearGradient id="navyGrad1" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#1e4e8c"/>
-                  <stop offset="100%" stop-color="#162844"/>
-                </linearGradient>
-              </defs>
-              <rect width="640" height="480" fill="url(#bgOffice1)"/>
-              <rect x="44" y="42" width="230" height="175" rx="10" fill="#ffffff" stroke="#c3d4e8" stroke-width="2"/>
-              <line x1="159" y1="42" x2="159" y2="217" stroke="#c3d4e8" stroke-width="2"/>
-              <line x1="44" y1="128" x2="274" y2="128" stroke="#c3d4e8" stroke-width="2"/>
-              <rect x="315" y="48" width="280" height="162" rx="10" fill="#ffffff" stroke="#b8c9df" stroke-width="2"/>
-              <path d="M345 170 L395 142 L445 152 L505 104 L565 78" fill="none" stroke="#c59b27" stroke-width="4" stroke-linecap="round"/>
-              <polygon points="565,78 550,78 561,91" fill="#c59b27"/>
-              <circle cx="395" cy="142" r="5" fill="#1e4e8c"/>
-              <circle cx="445" cy="152" r="5" fill="#1e4e8c"/>
-              <circle cx="505" cy="104" r="5" fill="#1e4e8c"/>
-              <rect x="345" y="72" width="110" height="10" rx="5" fill="#dbe6f4"/>
-              <rect x="345" y="90" width="80" height="8" rx="4" fill="#e8eff8"/>
-              <circle cx="195" cy="238" r="32" fill="#2c4365"/>
-              <path d="M135 375 C135 312 162 282 195 282 C228 282 255 312 255 375 Z" fill="url(#navyGrad1)"/>
-              <polygon points="195,284 185,325 195,342 205,325" fill="#c59b27"/>
-              <circle cx="445" cy="238" r="32" fill="#2c4365"/>
-              <path d="M385 375 C385 312 412 282 445 282 C478 282 505 312 505 375 Z" fill="#1e4e8c"/>
-              <polygon points="445,284 436,322 445,338 454,322" fill="#ffffff"/>
-              <rect x="275" y="218" width="90" height="36" rx="18" fill="#ffffff" stroke="#c59b27" stroke-width="2.5"/>
-              <circle cx="303" cy="236" r="4" fill="#1e4e8c"/>
-              <circle cx="320" cy="236" r="4" fill="#c59b27"/>
-              <circle cx="337" cy="236" r="4" fill="#1e4e8c"/>
-              <rect x="85" y="365" width="470" height="22" rx="8" fill="#ffffff" stroke="#b6c7dc" stroke-width="2"/>
-              <rect x="115" y="387" width="410" height="93" fill="#e5edf7"/>
-              <polygon points="235,365 265,320 330,320 315,365" fill="#162844"/>
-              <rect x="355" y="352" width="76" height="13" rx="3" fill="#ffffff" stroke="#9eb3ce" stroke-width="1.5"/>
-            </svg>
-            <div class="visual-caption">経営者の想いや現状を丁寧に伺い、次の一歩を一緒に整理します</div>
-          </div>
-        </div>
-
-        <div class="tag-grid">
-          <div class="tag-box">経営者のパートナー</div>
-          <div class="tag-box">経営・技術・組織・現場</div>
-          <div class="tag-box">全国オンライン対応</div>
-          <div class="tag-box">製造業ほか幅広い業種</div>
-        </div>
-
-        <div class="advisor-banner">
-          <span class="advisor-role">ADVISOR 経営・技術戦略アドバイザー</span>
-          <p><strong>経営・技術・組織・現場を一貫して支援</strong></p>
-          <p>経営者のパートナーとして、現状と課題を整理し次の一歩を考えます。</p>
-          <p><strong>5つの視点から会社全体を整理</strong>：人 物 金 時間 情報</p>
-          <p>鹿児島・九州の訪問相談と全国オンライン相談に対応しています。</p>
-        </div>
-
-        <h2>このようなお悩みはありませんか？</h2>
-        <ul class="worry-list">
-          <li>経営の方向性を整理したい。</li>
-          <li>人材育成や後継者育成を進めたい。</li>
-          <li>現場のムダや業務の停滞を改善したい。</li>
-          <li>利益や原価の構造を見直したい。</li>
-          <li>技術や商品・サービスの強みを活かしたい。</li>
-          <li>組織力や社員の力を高めたい。</li>
-          <li>DXを進めたいが、何から始めるべきか分からない。</li>
-        </ul>
-
-        <h2>経営戦略から現場の変革・実行まで</h2>
-        <p>J-pearは、経営者の考えを起点に、企業の現状と課題を整理し、経営の方向性と現場の改善をつなげて考えます。</p>
-
-        <div class="flow-diagram" aria-label="経営者の想いから企業の成長までの流れ">
-          <div class="flow-node flow-node--highlight">経営者の想い・将来構想</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">現状把握・5つの視点による課題整理</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">経営戦略・事業の方向性づくり</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">現場の変革・仕組み化・実行支援</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node flow-node--highlight">企業の持続的な成長と未来へ</div>
-        </div>
-
-        <h2>5つの視点（人・物・金・時間・情報）</h2>
-        <div class="five-grid">
-          <div class="five-card">
-            <div class="five-card__kanji">人</div>
-            <div class="five-card__sub">人材・後継者・組織</div>
-            <p class="five-card__desc">育成、役割分担、世代交代や組織の連携を整えます。</p>
-          </div>
-          <div class="five-card">
-            <div class="five-card__kanji">物</div>
-            <div class="five-card__sub">技術・商品・設備</div>
-            <p class="five-card__desc">自社の強みや設備・商品・サービスの活かし方を考えます。</p>
-          </div>
-          <div class="five-card">
-            <div class="five-card__kanji">金</div>
-            <div class="five-card__sub">利益・原価・収益性</div>
-            <p class="five-card__desc">原価構造やコストのムダを見直し、利益が残る体質へ導きます。</p>
-          </div>
-          <div class="five-card">
-            <div class="five-card__kanji">時間</div>
-            <div class="five-card__sub">業務効率・生産性</div>
-            <p class="five-card__desc">手戻りや停滞を減らし、経営判断や重要業務の時間を生みます。</p>
-          </div>
-          <div class="five-card">
-            <div class="five-card__kanji">情報</div>
-            <div class="five-card__sub">市場・顧客・データ</div>
-            <p class="five-card__desc">市場動向や顧客の声、現場データを整理して意思決定に活かします。</p>
-          </div>
-        </div>
-
-        <h2>対応業種と全国対応</h2>
-        <p>J-pearは鹿児島県霧島市を拠点とし、鹿児島・九州を中心とした訪問相談のほか、オンラインを活用した全国からのご相談に対応しています。</p>
-        <div class="industry-grid">
-          <div class="industry-card">
-            <span class="icon-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l6 4V7l6 4V4h4v17"/></svg></span>
-            <strong>製造業</strong>
-          </div>
-          <div class="industry-card">
-            <span class="icon-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 20h20M6 20V10l6-5 6 5v10"/></svg></span>
-            <strong>建設・土木</strong>
-          </div>
-          <div class="industry-card">
-            <span class="icon-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v11H3z"/></svg></span>
-            <strong>不動産</strong>
-          </div>
-          <div class="industry-card">
-            <span class="icon-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22V8M12 8C12 4 7 2 4 4c0 4 3 6 8 4zm0 2c0-3 5-5 8-3 0 4-3 5-8 3z"/></svg></span>
-            <strong>農業</strong>
-          </div>
-          <div class="industry-card">
-            <span class="icon-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12c4-5 11-5 16 0-5 5-12 5-16 0zm16 0l4-3v6l-4-3z"/></svg></span>
-            <strong>水産業</strong>
-          </div>
-          <div class="industry-card">
-            <span class="icon-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7zM5.5 19a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm13 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg></span>
-            <strong>運輸・物流</strong>
-          </div>
-          <div class="industry-card">
-            <span class="icon-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87"/></svg></span>
-            <strong>サービス業</strong>
-          </div>
-          <div class="industry-card">
-            <span class="icon-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
-            <strong>その他の中小企業</strong>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         02 J-pearの理念・コンセプト
-         ===================================================== -->
-    <section id="sec-02" class="page-section page-section--tinted">
-      <div class="section-inner">
-        <span class="section-badge">02｜CONCEPT</span>
-        <h2>02｜J-pearの理念・コンセプト：経営者のパートナーとして、企業の未来を一緒に考える</h2>
-
-        <div class="split-grid">
-          <div>
-            <h3>J-pearを立ち上げた考え</h3>
-            <p>企業の成長には、技術や商品だけでなく、人材の育成、組織の連携、仕事の仕組み、利益や情報の整理など、多くの要素が関わっています。ひとつの問題だけを切り取らず会社全体を見渡し、経営者の皆様と未来を一緒に考えたいという想いからJ-pearを立ち上げました。</p>
-
-            <h3>経営者の右腕としての役割</h3>
-            <p>経営者は日々の判断や責任を一人で抱えがちです。社内では話しにくい経営課題の相談や、考えを整理するための対話相手として、経営者の立場を尊重しながら判断材料や進め方の選択肢を一緒に整理します。</p>
-          </div>
-
-          <div class="visual-frame">
-            <svg viewBox="0 0 640 460" role="img" aria-label="経営者の考えに耳を傾け、対話で選択肢を整理するデザインイラスト">
-              <rect width="640" height="460" fill="#f3f7fc"/>
-              <circle cx="320" cy="230" r="175" fill="#ffffff" stroke="#d5e1f0" stroke-width="2"/>
-              <circle cx="320" cy="230" r="130" fill="none" stroke="#c59b27" stroke-width="2" stroke-dasharray="8 6"/>
-              <rect x="235" y="185" width="170" height="90" rx="14" fill="#162844"/>
-              <text x="320" y="224" text-anchor="middle" fill="#f3d478" font-size="15" font-weight="700">経営者のパートナー</text>
-              <text x="320" y="250" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="600">対話と課題整理</text>
-              <rect x="275" y="55" width="90" height="36" rx="18" fill="#1e4e8c"/>
-              <text x="320" y="78" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">人・組織</text>
-              <rect x="445" y="145" width="110" height="36" rx="18" fill="#1e4e8c"/>
-              <text x="500" y="168" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">物・技術</text>
-              <rect x="420" y="315" width="110" height="36" rx="18" fill="#1e4e8c"/>
-              <text x="475" y="338" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">金・収益</text>
-              <rect x="110" y="315" width="110" height="36" rx="18" fill="#1e4e8c"/>
-              <text x="165" y="338" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">時間・効率</text>
-              <rect x="85" y="145" width="110" height="36" rx="18" fill="#1e4e8c"/>
-              <text x="140" y="168" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">情報・市場</text>
-            </svg>
-            <div class="visual-caption">経営者の立場を尊重し、会社全体を見渡して選択肢を整理します</div>
-          </div>
-        </div>
-
-        <div class="split-grid" style="margin-top: 28px;">
-          <div class="visual-frame">
-            <svg viewBox="0 0 640 440" role="img" aria-label="経営の狙いと現場の実態をつなぐイラスト">
-              <rect width="640" height="440" fill="#ffffff"/>
-              <rect x="90" y="55" width="460" height="105" rx="14" fill="#162844"/>
-              <text x="320" y="102" text-anchor="middle" fill="#f3d478" font-size="18" font-weight="700">経営の狙い・将来構想</text>
-              <text x="320" y="132" text-anchor="middle" fill="#ffffff" font-size="14">事業の方向性・優先順位・収益構造の整理</text>
-              <path d="M250 175 L250 265 M235 190 L250 175 L265 190" stroke="#c59b27" stroke-width="5" fill="none" stroke-linecap="round"/>
-              <path d="M390 175 L390 265 M375 250 L390 265 L405 250" stroke="#c59b27" stroke-width="5" fill="none" stroke-linecap="round"/>
-              <rect x="275" y="202" width="90" height="36" rx="18" fill="#fbf6e6" stroke="#c59b27" stroke-width="2"/>
-              <text x="320" y="225" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">一貫支援</text>
-              <rect x="90" y="280" width="460" height="105" rx="14" fill="#eef3f9" stroke="#1e4e8c" stroke-width="2.5"/>
-              <text x="320" y="326" text-anchor="middle" fill="#162844" font-size="18" font-weight="700">現場の実態・仕組み化</text>
-              <text x="320" y="356" text-anchor="middle" fill="#223046" font-size="14">業務改善・標準化・人材育成・無理なく続く定着</text>
-            </svg>
-            <div class="visual-caption">経営の狙いと現場の実態の両方に目を向けます</div>
-          </div>
-
-          <div>
-            <h3>経営と現場の両面から考える姿勢</h3>
-            <p>机上の計画だけでは現場に定着せず、現場の工夫だけでは経営の方向性につながりにくいことがあります。経営の狙いと現場の実態の両方に目を向け、無理なく続く改善や戦略の方向性を探ります。</p>
-
-            <h3>人・物・金・時間・情報の考え方</h3>
-            <p>人（人材・後継者・組織）、物（技術・商品・設備）、金（利益・原価・収益性）、時間（業務効率・生産性）、情報（市場・顧客・データ）の5つの視点で捉えることで、課題のつながりと優先順位が明確になります。</p>
-          </div>
-        </div>
-
-        <h3>J-pearが目指すこと</h3>
-        <p>企業には、それぞれの歴史、強み、技術、人材、そして経営者の想いがあります。</p>
-        <p>その可能性を十分に活かすためには、目の前の問題だけでなく、会社全体を見渡し、将来を考えることが大切です。</p>
-        <p>J-pearは、経営者と同じ目線で課題を考え、経営の方向性と現場の取り組みを結びつけながら、企業の持続的な成長を支えます。</p>
-
-        <h3>経営者のパートナーとして</h3>
-        <p>答えを一方的に押しつけるのではなく、対話を通じて考えを整理し、選択肢を明確にし、次の一歩を一緒に考えます。</p>
-
-        <div class="flow-diagram" aria-label="理念から実行までのステップ図">
-          <div class="flow-node flow-node--highlight">経営者の想い・将来構想</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">経営課題の整理</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">経営戦略・事業の方向性</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">組織・人材・技術・現場</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node flow-node--highlight">改善・変革・実行</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         03 中小企業の経営課題
-         ===================================================== -->
-    <section id="sec-03" class="page-section">
-      <div class="section-inner">
-        <span class="section-badge">03｜ISSUES</span>
-        <h2>03｜中小企業の経営課題：5つの視点から整理する</h2>
-
-        <div class="split-grid" style="margin-bottom: 24px;">
-          <div>
-            <h3>経営課題は、ひとつだけで起きているとは限りません</h3>
-            <p>例えば、人材不足によって特定の社員に仕事が集中すると、業務の属人化や手戻りが増え、現場の生産性が低下することがあります。</p>
-            <p>その結果、納期や品質、利益にも影響する可能性があります。</p>
-            <p>このように、企業の課題は互いにつながっています。</p>
-            <p>J-pearは、目に見える問題だけでなく、その背景や原因にも目を向け、会社全体の視点から課題を整理します。</p>
-          </div>
-
-          <div class="visual-frame">
-            <svg viewBox="0 0 640 440" role="img" aria-label="職場で社員同士が業務の流れや改善点を話し合うイラスト">
-              <rect width="640" height="440" fill="#f4f8fd"/>
-              <rect x="65" y="45" width="510" height="185" rx="12" fill="#ffffff" stroke="#c3d4e8" stroke-width="2"/>
-              <rect x="95" y="75" width="120" height="54" rx="8" fill="#eef3f9" stroke="#1e4e8c" stroke-width="2"/>
-              <text x="155" y="107" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">業務の可視化</text>
-              <path d="M225 102 L255 102" stroke="#c59b27" stroke-width="3"/>
-              <rect x="260" y="75" width="120" height="54" rx="8" fill="#eef3f9" stroke="#1e4e8c" stroke-width="2"/>
-              <text x="320" y="107" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">属人化の解消</text>
-              <path d="M390 102 L420 102" stroke="#c59b27" stroke-width="3"/>
-              <rect x="425" y="75" width="120" height="54" rx="8" fill="#fbf6e6" stroke="#c59b27" stroke-width="2"/>
-              <text x="485" y="107" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">生産性・利益</text>
-              <rect x="95" y="152" width="450" height="48" rx="8" fill="#162844"/>
-              <text x="320" y="182" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">目に見える現象だけでなく、背景とつながりを整理</text>
-              <circle cx="180" cy="285" r="24" fill="#2c4365"/>
-              <path d="M135 395 C135 345 155 322 180 322 C205 322 225 345 225 395 Z" fill="#1e4e8c"/>
-              <circle cx="320" cy="280" r="26" fill="#2c4365"/>
-              <path d="M270 395 C270 340 292 318 320 318 C348 318 370 340 370 395 Z" fill="#162844"/>
-              <circle cx="460" cy="285" r="24" fill="#2c4365"/>
-              <path d="M415 395 C415 345 435 322 460 322 C485 322 505 345 505 395 Z" fill="#1e4e8c"/>
-            </svg>
-            <div class="visual-caption">職場の実態とつながりを把握し、優先順位を明確にします</div>
-          </div>
-        </div>
-
-        <div class="flow-diagram" aria-label="経営課題がつながる流れの図解">
-          <div class="flow-node">人材不足</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">特定の社員に仕事が集中</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">業務の属人化・手戻り</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">生産性の低下</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">納期・品質・利益への影響</div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node flow-node--highlight">会社全体で課題を整理</div>
-        </div>
-
-        <div class="five-grid">
-          <div class="five-card">
-            <div class="five-card__kanji">人</div>
-            <h3>人材不足・人材育成・後継者問題</h3>
-            <p class="five-card__desc">採用難だけでなく、若手育成、次世代リーダーや後継者への引き継ぎ、特定社員への業務集中や技能継承の遅れなどを整理し、役割分担と育成の方向性を考えます。</p>
-          </div>
-          <div class="five-card">
-            <div class="five-card__kanji">物</div>
-            <h3>技術・商品・設備の活用</h3>
-            <p class="five-card__desc">自社ならではの技術や現場ノウハウをどう活かすか、既存商品・サービスの強みをどう伸ばすか、設備の稼働や新商品開発の方向性を一緒に検討します。</p>
-          </div>
-          <div class="five-card">
-            <div class="five-card__kanji">金</div>
-            <h3>利益・原価・収益性</h3>
-            <p class="five-card__desc">原材料費や人件費の上昇、価格や原価の見直し、手戻りやムダによるコスト増など、利益を残すための収益構造と業務の進め方を整理します。</p>
-          </div>
-          <div class="five-card">
-            <div class="five-card__kanji">時間</div>
-            <h3>業務効率・生産性・時間</h3>
-            <p class="five-card__desc">経営者が日常業務に追われる状態や、属人化・手戻り・重複作業を減らし、標準化や業務プロセスの見直しによって生産性と時間を生み出します。</p>
-          </div>
-          <div class="five-card">
-            <div class="five-card__kanji">情報</div>
-            <h3>情報・市場・顧客・データ活用</h3>
-            <p class="five-card__desc">市場変化や顧客ニーズの把握、社内ノウハウの共有、現場データの活用など、経営判断に必要な情報を整理して意思決定や改善に活かします。</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         04 相談・助言領域
-         ===================================================== -->
-    <section id="sec-04" class="page-section page-section--tinted">
-      <div class="section-inner">
-        <span class="section-badge">04｜SUPPORT</span>
-        <h2>04｜相談・助言領域：中小企業の経営戦略から現場の業務改善まで</h2>
-
-        <div class="split-grid" style="margin-bottom: 24px;">
-          <div>
-            <h3>業種に合わせた課題の整理</h3>
-            <p>J-pearは、製造業で培った技術・設計・組織運営・業務改善の経験を活かしながら、業種ごとの仕事の特性や経営課題に合わせて、改善や成長の方向性を考えます。</p>
-            <p>製造業だけでなく、建設・土木、不動産、農業、水産、運輸・物流、サービス業など、幅広い業種の中小企業を対象としています。</p>
-          </div>
-
-          <div class="visual-frame">
-            <svg viewBox="0 0 640 420" role="img" aria-label="幅広い業種に対応する5つの支援領域イラスト">
-              <rect width="640" height="420" fill="#ffffff"/>
-              <rect x="45" y="40" width="550" height="340" rx="16" fill="#f5f8fc" stroke="#d5e1f0" stroke-width="2"/>
-              <rect x="195" y="65" width="250" height="44" rx="22" fill="#162844"/>
-              <text x="320" y="93" text-anchor="middle" fill="#f3d478" font-size="16" font-weight="700">多様な業種の経営・現場支援</text>
-              <rect x="85" y="135" width="140" height="46" rx="10" fill="#ffffff" stroke="#1e4e8c" stroke-width="2"/>
-              <text x="155" y="163" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">製造業</text>
-              <rect x="250" y="135" width="140" height="46" rx="10" fill="#ffffff" stroke="#1e4e8c" stroke-width="2"/>
-              <text x="320" y="163" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">建設・土木</text>
-              <rect x="415" y="135" width="140" height="46" rx="10" fill="#ffffff" stroke="#1e4e8c" stroke-width="2"/>
-              <text x="485" y="163" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">不動産</text>
-              <rect x="85" y="205" width="140" height="46" rx="10" fill="#ffffff" stroke="#1e4e8c" stroke-width="2"/>
-              <text x="155" y="233" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">農業</text>
-              <rect x="250" y="205" width="140" height="46" rx="10" fill="#ffffff" stroke="#1e4e8c" stroke-width="2"/>
-              <text x="320" y="233" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">水産業</text>
-              <rect x="415" y="205" width="140" height="46" rx="10" fill="#ffffff" stroke="#1e4e8c" stroke-width="2"/>
-              <text x="485" y="233" text-anchor="middle" fill="#162844" font-size="14" font-weight="700">運輸・物流</text>
-              <rect x="165" y="280" width="310" height="54" rx="12" fill="#fbf6e6" stroke="#c59b27" stroke-width="2.5"/>
-              <text x="320" y="313" text-anchor="middle" fill="#162844" font-size="15" font-weight="700">サービス業・その他の中小企業全般</text>
-            </svg>
-            <div class="visual-caption">経営の方向性から現場の仕組み化まで幅広く支援します</div>
-          </div>
-        </div>
-
-        <div class="card-grid-3">
-          <div class="info-card">
-            <h3>経営戦略・事業の方向性</h3>
-            <p>会社の将来構想や優先順位を整理し、自社の強みや競争力を活かした持続的な事業展開の方向性を一緒に考えます。</p>
-          </div>
-          <div class="info-card">
-            <h3>人材育成・組織づくり</h3>
-            <p>人材育成、次世代リーダー・後継者育成、役割分担と部門間連携の見直しを通じて、人が育ち機能する組織づくりを支援します。</p>
-          </div>
-          <div class="info-card">
-            <h3>技術戦略・商品開発</h3>
-            <p>自社技術の整理と活用、新商品・新サービスの企画や開発テーマの検討、付加価値向上に向けた方向性を助言します。</p>
-          </div>
-          <div class="info-card">
-            <h3>業務改善・生産性向上</h3>
-            <p>製造業をはじめ現場や事務のムダ・手戻りを削減し、業務プロセスの見直しや多能工化によって生産性向上を図ります。</p>
-          </div>
-          <div class="info-card">
-            <h3>TPS・5S・標準化・DX</h3>
-            <p>TPS（トヨタ生産方式）、5S、標準化、自工程完結の視点を土台とし、業務整理と一体となった無理のないDXの進め方を一緒に考えます。</p>
-          </div>
-        </div>
-
-        <h3>業種別の相談テーマ</h3>
-        <div class="card-grid-2">
-          <div class="info-card">
-            <h4>製造業</h4>
-            <p>品質・原価・工程・生産性・技術活用</p>
-          </div>
-          <div class="info-card">
-            <h4>建設・土木</h4>
-            <p>工程管理・人材育成・業務効率・組織運営</p>
-          </div>
-          <div class="info-card">
-            <h4>不動産</h4>
-            <p>顧客対応・業務管理・組織づくり</p>
-          </div>
-          <div class="info-card">
-            <h4>農業</h4>
-            <p>生産管理・人材・業務効率・事業継承</p>
-          </div>
-          <div class="info-card">
-            <h4>水産業</h4>
-            <p>生産・加工・販売・業務改善</p>
-          </div>
-          <div class="info-card">
-            <h4>運輸・物流</h4>
-            <p>業務効率・人材育成・業務管理</p>
-          </div>
-          <div class="info-card">
-            <h4>サービス業</h4>
-            <p>顧客対応・人材育成・業務改善</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         05 ご相談の進め方
-         ===================================================== -->
-    <section id="sec-05" class="page-section">
-      <div class="section-inner">
-        <span class="section-badge">05｜FLOW</span>
-        <h2>05｜ご相談の進め方：経営課題の整理から改善の方向性を考えるまで</h2>
-
-        <div class="split-grid" style="margin-bottom: 24px;">
-          <div>
-            <h3>まずは、お話を聞かせてください</h3>
-            <p>ご相談の段階で、課題や解決策が明確になっている必要はありません。</p>
-            <p>経営者のお考えや現在の状況を伺いながら、何が課題なのか、どこから取り組むべきなのかを一緒に整理します。</p>
-            <p>企業の状況やご希望に合わせて、オンラインまたは訪問での相談方法を検討します。</p>
-          </div>
-
-          <div class="visual-frame">
-            <svg viewBox="0 0 640 400" role="img" aria-label="初回相談から継続的な助言まで段階的に進めるイラスト">
-              <rect width="640" height="400" fill="#f4f8fd"/>
-              <rect x="60" y="45" width="520" height="310" rx="16" fill="#ffffff" stroke="#c3d4e8" stroke-width="2"/>
-              <text x="320" y="95" text-anchor="middle" fill="#162844" font-size="18" font-weight="700">課題がまとまっていなくても安心です</text>
-              <line x1="120" y1="115" x2="520" y2="115" stroke="#c59b27" stroke-width="2.5"/>
-              <rect x="100" y="150" width="80" height="150" rx="8" fill="#eef3f9"/>
-              <text x="140" y="185" text-anchor="middle" fill="#1e4e8c" font-size="14" font-weight="700">STEP 1</text>
-              <text x="140" y="225" text-anchor="middle" fill="#162844" font-size="13" font-weight="700">初回相談</text>
-              <rect x="195" y="150" width="80" height="150" rx="8" fill="#eef3f9"/>
-              <text x="235" y="185" text-anchor="middle" fill="#1e4e8c" font-size="14" font-weight="700">STEP 2</text>
-              <text x="235" y="225" text-anchor="middle" fill="#162844" font-size="13" font-weight="700">現状把握</text>
-              <rect x="290" y="150" width="80" height="150" rx="8" fill="#eef3f9"/>
-              <text x="330" y="185" text-anchor="middle" fill="#1e4e8c" font-size="14" font-weight="700">STEP 3</text>
-              <text x="330" y="225" text-anchor="middle" fill="#162844" font-size="13" font-weight="700">課題整理</text>
-              <rect x="385" y="150" width="80" height="150" rx="8" fill="#eef3f9"/>
-              <text x="425" y="185" text-anchor="middle" fill="#1e4e8c" font-size="14" font-weight="700">STEP 4</text>
-              <text x="425" y="225" text-anchor="middle" fill="#162844" font-size="13" font-weight="700">方向性</text>
-              <rect x="480" y="150" width="80" height="150" rx="8" fill="#162844"/>
-              <text x="520" y="185" text-anchor="middle" fill="#f3d478" font-size="14" font-weight="700">STEP 5</text>
-              <text x="520" y="225" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">継続助言</text>
-            </svg>
-            <div class="visual-caption">お話を伺いながら、無理のないステップを一緒に組み立てます</div>
-          </div>
-        </div>
-
-        <div class="flow-diagram" aria-label="ご相談の進め方 STEP 1 から STEP 5">
-          <div class="flow-node">
-            <div class="lead-copy" style="margin-bottom: 4px;">STEP 1｜初回相談</div>
-            <p style="margin: 0; font-weight: 500;">現在のお悩みや気になっていることを伺います。内容がまとまっていなくても構いません。</p>
-          </div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">
-            <div class="lead-copy" style="margin-bottom: 4px;">STEP 2｜現状の把握</div>
-            <p style="margin: 0; font-weight: 500;">事業状況、現場の業務フロー、組織体制、直面している課題や制約を丁寧に確認します。</p>
-          </div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">
-            <div class="lead-copy" style="margin-bottom: 4px;">STEP 3｜課題の整理</div>
-            <p style="margin: 0; font-weight: 500;">5つの視点から背景や原因、課題のつながりを整理し、優先順位を明確にします。</p>
-          </div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node">
-            <div class="lead-copy" style="margin-bottom: 4px;">STEP 4｜改善の方向性</div>
-            <p style="margin: 0; font-weight: 500;">貴社の実態に合った改善・戦略の方向性や取り組むステップを一緒に検討します。</p>
-          </div>
-          <div class="flow-arrow" aria-hidden="true">↓</div>
-          <div class="flow-node flow-node--highlight">
-            <div class="lead-copy" style="margin-bottom: 4px;">STEP 5｜継続的な助言</div>
-            <p style="margin: 0; font-weight: 500;">必要に応じて定期的な対話や助言を行い、進捗確認や方針の見直しをサポートします。</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         06 代表プロフィール
-         ===================================================== -->
-    <section id="sec-06" class="page-section page-section--tinted">
-      <div class="section-inner">
-        <span class="section-badge">06｜PROFILE</span>
-        <h2>06｜代表プロフィール：30年以上の技術・設計・組織マネジメントの実務経験</h2>
-
-        <div class="split-grid">
-          <div>
-            <h3>経験を中小企業の経営支援に活かす</h3>
-            <p>技術・設計・研究開発、組織マネジメント、現場改善など、これまでの実務経験を活かし、企業の状況に応じた課題整理と改善の方向性づくりを支援します。</p>
-            <p>経営者の考えを尊重し、現場の実態を理解しながら、企業にとって無理のない取り組みを一緒に考えていきます。</p>
-
-            <h3>自動車産業での実務経験</h3>
-            <p>30年以上にわたり自動車産業の現場・開発・管理の業務に携わり、品質・コスト・納期・安全・人材育成が求められる環境で実践的な経験を積んできました。</p>
-          </div>
-
-          <div class="visual-frame" style="max-width: 380px; justify-self: center;">
-            <svg viewBox="0 0 400 420" role="img" aria-label="J-pear 代表 経営・技術戦略アドバイザー 草薙洋樹 ポートレートイラスト">
-              <rect width="400" height="420" fill="#eef3f9"/>
-              <circle cx="200" cy="148" r="56" fill="#2c4365"/>
-              <path d="M95 360 C95 268 138 228 200 228 C262 228 305 268 305 360 Z" fill="#162844"/>
-              <polygon points="200,232 184,295 200,318 216,295" fill="#c59b27"/>
-              <rect x="45" y="348" width="310" height="48" rx="8" fill="#ffffff" stroke="#d5e1f0" stroke-width="1.5"/>
-              <text x="200" y="378" text-anchor="middle" fill="#162844" font-size="15" font-weight="700">代表 草薙 洋樹</text>
-            </svg>
-            <div class="visual-caption">J-pear 経営・技術戦略アドバイザー 草薙 洋樹</div>
-          </div>
-        </div>
-
-        <div class="stats-grid">
-          <div class="stat-box">
-            <div class="stat-num">30年以上</div>
-            <div class="stat-label">自動車産業での実務経験</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num">約20年</div>
-            <div class="stat-label">技術・設計・研究開発経験</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num">約8年</div>
-            <div class="stat-label">管理職としての組織運営</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-num">約30名・4G</div>
-            <div class="stat-label">組織マネジメント経験</div>
-          </div>
-        </div>
-
-        <h3>技術・設計・研究開発</h3>
-        <p>技術・設計・研究開発に約20年従事し、CADによる設計開発や複数の特許取得に関わりました。技術や商品の強みを活かした技術戦略の助言につなげています。</p>
-
-        <h3>約30名・4グループの組織管理</h3>
-        <p>約8年間の管理職経験の中で約30名・4グループの組織マネジメントを担当し、人材育成、役割分担、業務の偏り解消、部門間連携に取り組んできました。</p>
-
-        <h3>TPS・自工程完結・5S・標準化</h3>
-        <p>TPS（トヨタ生産方式）、自工程完結、5S、標準化、業務改善などの実務経験をもとに、ムダや手戻りを減らし現場で定着する仕組みづくりを支援します。</p>
-
-        <h3>J-pearを立ち上げた理由</h3>
-        <p>企業の成長には、技術・商品だけでなく、人材・組織・仕事の仕組み・経営判断など多くの要素がつながっています。これまでの実務経験を中小企業の経営者の皆様との対話に活かし、課題の整理から今後の方向性づくりまで一緒に考えたいという想いからJ-pearを立ち上げました。</p>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         07 よくある質問（回答常時表示）
-         ===================================================== -->
-    <section id="sec-07" class="page-section">
-      <div class="section-inner">
-        <span class="section-badge">07｜FAQ</span>
-        <h2>07｜よくある質問</h2>
-
-        <div class="faq-list">
-          <div class="faq-card">
-            <div class="faq-q"><span class="q-mark">Q1</span><span>どのような経営課題を相談できますか？</span></div>
-            <p class="faq-a">経営戦略や事業の方向性、人材育成・後継者問題・組織づくり、技術戦略・商品開発、業務改善・生産性向上、TPS・5S・標準化・DXなど幅広い経営課題をご相談いただけます。内容がまだ整理できていなくても構いません。対話を通じて課題を整理し、優先順位や改善の方向性を一緒に考えます。</p>
-          </div>
-
-          <div class="faq-card">
-            <div class="faq-q"><span class="q-mark">Q2</span><span>製造業以外にも対応できるか？</span></div>
-            <p class="faq-a">はい、製造業以外の中小企業様にも対応しています。建設・土木、不動産、農業、水産、運輸、サービス業など業種を問わず、経営課題の整理、業務改善、人材・組織づくり、事業の方向性についてご相談いただけます。</p>
-          </div>
-
-          <div class="faq-card">
-            <div class="faq-q"><span class="q-mark">Q3</span><span>全国から相談できるか？</span></div>
-            <p class="faq-a">はい、全国からご相談いただけます。鹿児島県霧島市を拠点としており、鹿児島・九州を中心に訪問相談を行うほか、オンラインを活用して全国の中小企業様と対話・助言を行っています。</p>
-          </div>
-
-          <div class="faq-card">
-            <div class="faq-q"><span class="q-mark">Q4</span><span>オンライン相談は可能か？</span></div>
-            <p class="faq-a">はい、オンライン相談が可能です。遠方の企業様や移動時間を抑えたい経営者様でも、資料共有や画面対話を通じて現状把握や課題整理を進められます。</p>
-          </div>
-
-          <div class="faq-card">
-            <div class="faq-q"><span class="q-mark">Q5</span><span>料金や契約について教えてください</span></div>
-            <p class="faq-a">ご相談の内容や頻度、訪問・オンラインなどの進め方によって異なります。初回から継続契約を前提とするものではなく、まずはお話を伺ったうえで、対応できる範囲や進め方、料金について丁寧にご案内いたします。</p>
-          </div>
-
-          <div class="faq-card">
-            <div class="faq-q"><span class="q-mark">Q6</span><span>会社の規模が小さくても相談できますか？</span></div>
-            <p class="faq-a">はい。会社の規模だけで判断するのではなく、経営者が抱えている課題や今後の方向性を伺いながら、相談内容に応じて対応を検討します。</p>
-          </div>
-
-          <div class="faq-card">
-            <div class="faq-q"><span class="q-mark">Q7</span><span>何を相談すればよいか分からない場合でも大丈夫ですか？</span></div>
-            <p class="faq-a">はい。最初から相談内容が明確になっている必要はありません。お話を伺いながら、現在の状況や気になっていることを整理していきます。</p>
-          </div>
-
-          <div class="faq-card">
-            <div class="faq-q"><span class="q-mark">Q8</span><span>TPSや5Sは製造業以外でも活用できますか？</span></div>
-            <p class="faq-a">業務の標準化、ムダの削減、仕事の流れの見直しなどの考え方は、製造業以外の業種でも活用できる場合があります。それぞれの業種や業務の実態に合わせて検討します。</p>
-          </div>
-
-          <div class="faq-card">
-            <div class="faq-q"><span class="q-mark">Q9</span><span>相談内容や会社の情報は秘密にしてもらえますか？</span></div>
-            <p class="faq-a">ご相談内容や企業情報は適切に取り扱い、秘密保持に配慮します。具体的な情報の取り扱いについては、ご相談時に確認します。</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         08 お問い合わせ
-         ===================================================== -->
-    <section id="sec-08" class="page-section page-section--tinted">
-      <div class="section-inner">
-        <span class="section-badge">08｜CONTACT</span>
-        <h2>08｜お問い合わせ：経営・技術・組織・業務改善についてご相談ください</h2>
-
-        <div class="split-grid" style="margin-bottom: 20px;">
-          <div>
-            <p>内容がまだ整理できていなくても構いません。経営相談・経営改善に関するお悩みやご要望を下記フォームからお知らせください。</p>
-
-            <h3>相談できる内容</h3>
-            <p>経営戦略や事業の方向性、人材育成・後継者育成・組織づくり、技術戦略・商品開発、業務改善・生産性向上、TPS・5S・標準化・DXなど、経営課題全般の整理と方向性の検討にご相談いただけます。</p>
-
-            <h3>全国オンライン対応</h3>
-            <p>鹿児島県霧島市を拠点とし、鹿児島・九州を中心に訪問相談を行うほか、オンライン相談により全国の中小企業様からお問い合わせいただけます。</p>
-          </div>
-
-          <div class="visual-frame">
-            <svg viewBox="0 0 640 420" role="img" aria-label="清潔感のある仕事机とパソコン・ノートでオンライン相談にも対応するイラスト">
-              <rect width="640" height="420" fill="#f3f7fc"/>
-              <rect x="60" y="305" width="520" height="22" rx="8" fill="#ffffff" stroke="#b6c7dc" stroke-width="2"/>
-              <rect x="95" y="327" width="450" height="93" fill="#e1eaf6"/>
-              <rect x="175" y="130" width="240" height="162" rx="10" fill="#162844"/>
-              <rect x="188" y="143" width="214" height="134" rx="4" fill="#ffffff"/>
-              <circle cx="295" cy="195" r="24" fill="#1e4e8c"/>
-              <path d="M255 262 C255 232 272 222 295 222 C318 222 335 232 335 262 Z" fill="#162844"/>
-              <rect x="150" y="292" width="290" height="13" rx="4" fill="#9fb3ce"/>
-              <rect x="445" y="245" width="95" height="60" rx="6" fill="#fbf6e6" stroke="#c59b27" stroke-width="2"/>
-              <line x1="460" y1="265" x2="525" y2="265" stroke="#c59b27" stroke-width="2"/>
-              <line x1="460" y1="282" x2="510" y2="282" stroke="#c59b27" stroke-width="2"/>
-            </svg>
-            <div class="visual-caption">オンライン・訪問どちらのご相談も丁寧に対応いたします</div>
-          </div>
-        </div>
-
-        <h3>まずはお気軽にお問い合わせください</h3>
-        <p>経営について気になっていること、会社の将来について考えていること、現場や組織の改善についてなど、どのようなことでもお知らせください。</p>
-        <p>まだ具体的な課題や解決策が決まっていない段階でも構いません。</p>
-        <p>お問い合わせ内容を確認したうえで、ご連絡いたします。</p>
-
-        <h3>全国オンライン対応</h3>
-        <p>J-pearは鹿児島県霧島市を拠点とし、鹿児島・九州を中心とした訪問相談のほか、オンラインを活用した全国からのご相談に対応しています。</p>
-
-        <form id="jpearContactForm" class="contact-form" action="https://script.google.com/macros/s/AKfycbwTvhpYDbP7W_FGgsh7VxjfdCVhQpMF0nz7csRcLDoxDFT6I7zQ92aOTDilZi_oBVxYIw/exec" method="POST">
-          <p>現在、会社のことで気になっていることや、経営相談・業務改善についてお話ししたいことを自由にご記入ください。</p>
-
-          <div class="form-group">
-            <label for="company">会社名<span class="req-badge">必須</span></label>
-            <input type="text" id="company" name="company" class="form-control" required placeholder="例：株式会社〇〇">
-          </div>
-
-          <div class="form-group">
-            <label for="name">お名前<span class="req-badge">必須</span></label>
-            <input type="text" id="name" name="name" class="form-control" required placeholder="例：山田 太郎">
-          </div>
-
-          <div class="form-group">
-            <label for="role">役職<span class="req-badge">必須</span></label>
-            <input type="text" id="role" name="role" class="form-control" required placeholder="例：代表取締役、専務取締役、工場長など">
-          </div>
-
-          <div class="form-group">
-            <label for="email">メールアドレス<span class="req-badge">必須</span></label>
-            <input type="email" id="email" name="email" class="form-control" required placeholder="例：info@example.jp">
-          </div>
-
-          <div class="form-group">
-            <label for="phone">電話番号<span class="opt-badge">任意</span></label>
-            <input type="tel" id="phone" name="phone" class="form-control" placeholder="例：0995-XX-XXXX">
-          </div>
-
-          <div class="form-group">
-            <label>相談したい分野</label>
-            <div class="checkbox-row">
-              <label class="checkbox-item"><input type="checkbox" name="topics[]" value="経営戦略・事業の方向性"> 経営戦略・事業の方向性</label>
-              <label class="checkbox-item"><input type="checkbox" name="topics[]" value="人材育成・組織づくり"> 人材育成・組織づくり</label>
-              <label class="checkbox-item"><input type="checkbox" name="topics[]" value="技術戦略・商品開発"> 技術戦略・商品開発</label>
-              <label class="checkbox-item"><input type="checkbox" name="topics[]" value="業務改善・生産性向上"> 業務改善・生産性向上</label>
-              <label class="checkbox-item"><input type="checkbox" name="topics[]" value="TPS・5S・標準化・DX"> TPS・5S・標準化・DX</label>
-              <label class="checkbox-item"><input type="checkbox" name="topics[]" value="その他・まだ整理できていない"> その他・まだ整理できていない</label>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="message">相談内容<span class="req-badge">必須</span></label>
-            <textarea id="message" name="message" class="form-control" required placeholder="現在、会社のことで気になっていることや、経営相談・業務改善についてお話ししたいことを自由にご記入ください。"></textarea>
-          </div>
-
-          <!-- スパム・不正送信防止認証（絵とボタン配置） -->
-          <div class="form-group" id="humanVerifyBox" style="background: #f5f8fc; border: 1px solid #d8e1ec; border-radius: 10px; padding: 16px;">
-            <label>スパム・不正送信防止認証<span class="req-badge">必須</span></label>
-            <p id="verifyPrompt" style="font-size: 0.92rem; margin-bottom: 10px;">下の絵の中から「<strong>時計（時間）</strong>」のボタンを押してください。</p>
-            <div id="verifyButtons" style="display: flex; gap: 10px; flex-wrap: wrap;">
-              <button type="button" class="verify-choice-btn" data-choice="factory" style="padding: 10px 16px; border: 1px solid #b8c7da; border-radius: 8px; background: #fff; cursor: pointer; font-weight: 700; min-height: 44px;">🏭 工場</button>
-              <button type="button" class="verify-choice-btn" data-choice="clock" style="padding: 10px 16px; border: 1px solid #b8c7da; border-radius: 8px; background: #fff; cursor: pointer; font-weight: 700; min-height: 44px;">🕒 時計</button>
-              <button type="button" class="verify-choice-btn" data-choice="chart" style="padding: 10px 16px; border: 1px solid #b8c7da; border-radius: 8px; background: #fff; cursor: pointer; font-weight: 700; min-height: 44px;">📊 グラフ</button>
-            </div>
-            <input type="hidden" id="humanVerified" name="humanVerified" value="">
-            <p id="verifyMessage" style="font-size: 0.86rem; margin: 8px 0 0; color: #1e4e8c; font-weight: 700;"></p>
-          </div>
-
-          <button type="submit" id="submitBtn" class="submit-btn">送信する</button>
-
-          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
-        </form>
-
-        <div class="privacy-box">
-          <h3>個人情報の取り扱い</h3>
-          <p style="margin-bottom: 0;">お問い合わせフォームにご入力いただいた会社名、お名前、役職、メールアドレス、電話番号、相談内容等の個人情報は、ご相談への回答および必要なご連絡のためにのみ利用し、法令に基づく場合を除き第三者へ提供しません。</p>
-        </div>
-
-        <div class="fb-callout">
-          <p style="margin-bottom: 12px;">J-pearの考え方や日々の情報は、公式Facebookページでも発信しています。</p>
-          <a href="https://www.facebook.com/share/1F9vssRtiX/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="fb-link-btn">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
-            </svg>
-            <span>J-pear公式Facebookページを見る</span>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <a href="https://khirohayato-ctrl.github.io/j-pear/" class="logo" aria-label="J-pear ホーム">
-        <svg class="logo-mark-svg" viewBox="0 0 360 110" role="img" aria-label="J-pear 正式ロゴ">
-          <defs>
-            <linearGradient id="goldArcGradFooter" x1="0" y1="0" x2="1" y2="0.4">
-              <stop offset="0%" stop-color="#b88918"/>
-              <stop offset="50%" stop-color="#e5c158"/>
-              <stop offset="100%" stop-color="#b88918"/>
-            </linearGradient>
-          </defs>
-          <rect width="360" height="110" fill="#ffffff"/>
-          <path d="M24 88 C115 106, 265 98, 336 44" fill="none" stroke="url(#goldArcGradFooter)" stroke-width="5" stroke-linecap="round"/>
-          <path d="M92 38 C178 12, 278 18, 326 42" fill="none" stroke="url(#goldArcGradFooter)" stroke-width="4" stroke-linecap="round"/>
-          <polygon points="326,10 331,24 345,29 331,34 326,48 321,34 307,29 321,24" fill="#d4aa38"/>
-          <text x="28" y="72" fill="#162844" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="62">J-pear</text>
-        </svg>
-      </a>
-      <p class="footer-copy">© J-pear 経営・技術戦略アドバイザー</p>
-    </div>
-  </footer>
-
-  <script src="script.js" defer></script>
-</body>
-</html>
+/* =========================================================
+   J-pear 高級感・書式・背面・配置 統合スタイルシート
+   ========================================================= */
+
+:root {
+  --navy-950: #061326;
+  --navy-900: #0b213d;
+  --navy-800: #133159;
+  --ivory-50: #faf6ec;
+  --ivory-100: #f2ebd9;
+  --sand-50: #f7f3e8;
+  --sand-100: #ece4d1;
+  --slate-50: #e8eff7;
+  --slate-100: #dce6f2;
+  --gold-200: #f4e5b8;
+  --gold-300: #e8cf84;
+  --gold-400: #d4af37;
+  --gold-500: #c5a059;
+  --gold-600: #a67c2e;
+  --ink-dark: #0b213d;
+  --ink-muted: #475569;
+  --border-light: rgba(11, 33, 61, 0.12);
+  --border-gold: rgba(212, 175, 55, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  font-size: 16px;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 1.02rem;
+  line-height: 1.85;
+  letter-spacing: -0.01em;
+  color: var(--ink-dark);
+  background-color: var(--navy-950);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-jp,
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Noto Serif JP", Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif;
+  letter-spacing: 0.01em;
+  margin-top: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.22s ease, background-color 0.22s ease, border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+/* ヘッダー：ロゴとショートカットを同じ並び（1行）に整列 */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(11, 33, 61, 0.1);
+  box-shadow: 0 6px 24px rgba(6, 19, 38, 0.08);
+}
+
+.header-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-link:hover .brand-logo-svg {
+  transform: scale(1.02);
+}
+
+.brand-logo-svg {
+  height: 44px;
+  width: auto;
+  display: block;
+  transition: transform 0.22s ease;
+}
+
+.brand-tag {
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: var(--ink-muted);
+  border-left: 1px solid #cbd5e1;
+  padding-left: 12px;
+  white-space: nowrap;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.header-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-item {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-dark);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.nav-item:hover {
+  background-color: #f1f5f9;
+  color: var(--gold-600);
+}
+
+.nav-item--cta {
+  background-color: var(--navy-900);
+  color: #ffffff;
+  padding: 0 16px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 0 4px 12px rgba(11, 33, 61, 0.16);
+}
+
+.nav-item--cta:hover {
+  background-color: var(--navy-800);
+  color: var(--gold-300);
+  transform: translateY(-1px);
+}
+
+.nav-item--fb {
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: var(--navy-900);
+  gap: 6px;
+}
+
+.nav-item--fb:hover {
+  border-color: var(--gold-500);
+  color: var(--gold-600);
+}
+
+/* トップヒーロー：重厚な濃紺×ゴールド光彩×白文字 */
+.hero-section {
+  background:
+    radial-gradient(circle at 85% 18%, rgba(212, 175, 55, 0.24) 0%, rgba(11, 33, 61, 0) 48%),
+    radial-gradient(circle at 14% 88%, rgba(30, 74, 128, 0.42) 0%, rgba(6, 19, 38, 0) 55%),
+    linear-gradient(135deg, #061326 0%, #0b213d 55%, #133159 100%);
+  color: #ffffff;
+  padding: 76px 24px 88px;
+  position: relative;
+  overflow: hidden;
+}
+
+.container-wide {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.container-narrow {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(232, 207, 132, 0.5);
+  color: var(--gold-200);
+  font-size: 0.82rem;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.hero-title {
+  font-size: clamp(1.85rem, 3.4vw, 2.55rem);
+  font-weight: 700;
+  line-height: 1.35;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+/* 横幅いっぱいにスーッと伸びるゴールドライン */
+.gold-rule {
+  width: 100%;
+  height: 1.5px;
+  background: linear-gradient(90deg, #a67c2e 0%, #d4af37 35%, rgba(212, 175, 55, 0.3) 85%, rgba(212, 175, 55, 0) 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.12s;
+  margin: 14px 0 18px;
+}
+
+.page-panel.is-visible .gold-rule,
+.hero-section.is-visible .gold-rule {
+  transform: scaleX(1);
+}
+
+.hero-lead {
+  font-size: clamp(1.05rem, 1.8vw, 1.22rem);
+  font-weight: 600;
+  color: var(--gold-200);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+.hero-body p {
+  color: #e2e8f0;
+  font-size: 0.98rem;
+  line-height: 1.85;
+  margin: 0 0 12px;
+}
+
+/* セクション背面（ページごとの明確な区切りと高級感） */
+.page-panel {
+  padding: 84px 24px;
+  border-top: 4px solid var(--gold-500);
+  box-shadow: 0 -14px 32px -12px rgba(6, 19, 38, 0.28);
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+}
+
+.page-panel.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.panel-ivory {
+  background: linear-gradient(165deg, #faf6ec 0%, #f2ebd9 100%);
+  color: var(--ink-dark);
+}
+
+.panel-navy-deep {
+  background:
+    radial-gradient(circle at 90% 12%, rgba(212, 175, 55, 0.16) 0%, rgba(11, 33, 61, 0) 45%),
+    linear-gradient(165deg, #091b33 0%, #0e2748 100%);
+  color: #ffffff;
+}
+
+.panel-slate {
+  background: linear-gradient(165deg, #e8eff7 0%, #dce6f2 100%);
+  color: var(--ink-dark);
+}
+
+.panel-midnight {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(212, 175, 55, 0.15) 0%, rgba(11, 33, 61, 0) 45%),
+    linear-gradient(165deg, #061326 0%, #102b4f 100%);
+  color: #ffffff;
+}
+
+.panel-sand {
+  background: linear-gradient(165deg, #f7f3e8 0%, #ece4d1 100%);
+  color: var(--ink-dark);
+}
+
+.panel-royal {
+  background: linear-gradient(165deg, #0b213d 0%, #153661 100%);
+  color: #ffffff;
+}
+
+.panel-pale-blue {
+  background: linear-gradient(165deg, #ebf1f8 0%, #dfe8f3 100%);
+  color: var(--ink-dark);
+}
+
+.section-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: clamp(1.5rem, 2.7vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+/* カード・グリッド・図解配置 */
+.two-col {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card-white {
+  background-color: #ffffff;
+  color: var(--ink-dark);
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid rgba(11, 33, 61, 0.1);
+  box-shadow: 0 10px 26px rgba(6, 19, 38, 0.08);
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #c5a059 0%, #e8cf84 55%, #d4af37 100%);
+  color: #061326;
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 13px 22px;
+  font-size: 0.92rem;
+}
+
+.btn-gold:hover {
+  filter: brightness(1.04);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px -6px rgba(212, 175, 55, 0.45);
+}
+
+.btn-navy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--navy-900);
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 13px 22px;
+  font-size: 0.92rem;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+}
+
+.btn-navy:hover {
+  background-color: var(--navy-800);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -6px rgba(11, 33, 61, 0.35);
+}
+
+.tab-btn {
+  padding: 9px 16px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+.tab-btn:hover {
+  border-color: var(--gold-300);
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.tab-btn.is-active {
+  background-color: var(--gold-500);
+  color: #061326;
+  border-color: var(--gold-300);
+  box-shadow: 0 4px 12px -2px rgba(212, 175, 55, 0.35);
+}
+
+/* FAQ アコーディオン */
+details.faq-box {
+  background-color: #ffffff;
+  color: var(--ink-dark);
+  border-radius: 16px;
+  border: 1px solid rgba(11, 33, 61, 0.1);
+  padding: 20px 24px;
+  box-shadow: 0 8px 20px rgba(6, 19, 38, 0.1);
+}
+
+details.faq-box summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: "Noto Serif JP", Georgia, serif;
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--ink-dark);
+}
+
+details.faq-box summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-plus {
+  color: var(--gold-600);
+  font-size: 1.25rem;
+  font-weight: 700;
+  transition: transform 0.25s ease;
+  flex-shrink: 0;
+}
+
+details[open] .faq-plus {
+  transform: rotate(45deg);
+}
+
+/* 問い合わせフォーム */
+.form-panel {
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  color: var(--ink-dark);
+  border-radius: 18px;
+  padding: 36px;
+  border: 1px solid rgba(11, 33, 61, 0.12);
+  border-top: 4px solid var(--navy-900);
+  box-shadow: 0 18px 38px rgba(6, 19, 38, 0.12);
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink-dark);
+  margin-bottom: 6px;
+}
+
+.field-input,
+.field-select,
+.field-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: var(--ink-dark);
+  background-color: #ffffff;
+}
+
+.field-input:focus,
+.field-select:focus,
+.field-textarea:focus {
+  outline: none;
+  border-color: var(--gold-500);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.22);
+}
+
+/* フッター */
+.site-footer {
+  background-color: var(--navy-950);
+  color: #cbd5e1;
+  padding: 48px 24px 32px;
+  border-top: 4px solid var(--gold-500);
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  font-size: 0.86rem;
+  color: #cbd5e1;
+}
+
+.footer-nav a:hover {
+  color: var(--gold-300);
+}
+
+.footer-bottom {
+  padding-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.78rem;
+  color: #64748b;
+}
+
+/* モバイルメニュー */
+.mobile-toggle {
+  display: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: var(--navy-900);
+  cursor: pointer;
+}
+
+.mobile-drawer {
+  display: none;
+  background-color: #ffffff;
+  border-top: 1px solid #f1f5f9;
+  padding: 14px 20px 18px;
+  box-shadow: 0 12px 24px rgba(6, 19, 38, 0.12);
+}
+
+.mobile-drawer.is-open {
+  display: block;
+}
+
+.mobile-drawer a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--navy-900);
+}
+
+.mobile-drawer a:hover {
+  background-color: #f8fafc;
+}
+
+@media (max-width: 1024px) {
+  .header-nav {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-grid,
+  .two-col,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .grid-2,
+  .grid-3,
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .form-panel {
+    padding: 24px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-panel,
+  .gold-rule,
+  .btn-gold,
+  .btn-navy,
+  .faq-plus {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
