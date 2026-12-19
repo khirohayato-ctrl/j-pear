@@ -1,4 +1,5 @@
 (() => {
+  const start = () => {
   const pages = [
     ["02-concept.html","concept"],
     ["03-management-issues.html","issues"],
@@ -27,6 +28,11 @@
   async function loadSections() {
     const host = document.getElementById("pageSections");
     if (!host) return;
+    if (host.querySelector(".content-section")) {
+      initializeReveal();
+      initializeContactForm();
+      return;
+    }
     try {
       const fragments = await Promise.all(pages.map(async ([url]) => {
         const response = await fetch(url);
@@ -43,13 +49,21 @@
   }
 
   function initializeReveal() {
-    const items = document.querySelectorAll(".reveal");
+    const items = [...document.querySelectorAll(".reveal:not([data-reveal-ready])")];
+    if (!items.length) return;
+    items.forEach(item => { item.dataset.revealReady = "1"; });
     if (!("IntersectionObserver" in window)) {
       items.forEach(item => item.classList.add("visible"));
       return;
     }
     items.forEach((item, index) => {
       item.style.transitionDelay = `${(index % 4) * 90}ms`;
+      // 画面より下のものだけ隠して浮き上がらせる。JSが動かない場合は文字が最初から見える。
+      if (item.getBoundingClientRect().top >= window.innerHeight * 0.88) {
+        item.classList.add("armed");
+      } else {
+        item.classList.add("visible");
+      }
     });
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
@@ -58,8 +72,14 @@
           observer.unobserve(entry.target);
         }
       });
-    }, {threshold: 0.12, rootMargin: "0px 0px -40px 0px"});
+    }, {threshold: 0.05, rootMargin: "0px 0px -12% 0px"});
     items.forEach(item => observer.observe(item));
+    // failsafe: スクロール位置で定期確認し、画面内・近く・通り過ぎた文字は必ず表示
+    const checkVisible = () => items.forEach(item => { const r=item.getBoundingClientRect(); if (r.bottom < 0 || r.top < window.innerHeight * 0.88) item.classList.add("visible"); });
+    window.addEventListener("scroll", checkVisible, {passive:true});
+    window.addEventListener("resize", checkVisible);
+    setInterval(checkVisible, 700);
+    setTimeout(checkVisible, 300);
   }
 
   function initializeContactForm() {
@@ -96,5 +116,12 @@
     });
   }
 
+  initializeReveal();
   loadSections();
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start, {once:true});
+  } else {
+    start();
+  }
 })();
