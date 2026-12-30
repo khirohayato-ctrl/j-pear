@@ -50,7 +50,7 @@
   <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">MENU <span>☰</span></button>
   <nav id="mainNav" class="main-nav" aria-label="メインメニュー">
     <a href="#concept">理念</a><a href="#issues">経営課題</a><a href="#services">助言領域</a>
-    <a href="#flow">相談の進め方</a><a href="#profile">プロフィール</a><a href="#faq">FAQ</a>
+    <a href="#flow">相談の進め方</a><a href="#profile">プロフィール</a><a href="#articles">記事</a><a href="#faq">FAQ</a>
     <a class="nav-contact" href="#contact">お問い合わせ</a>
     <a class="nav-instagram" href="https://www.instagram.com/jpear.kagoshima/" target="_blank" rel="noopener noreferrer" aria-label="Instagram（新しいタブで開く）"><svg class="ig-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="0.6" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
     <a class="nav-facebook" href="https://www.facebook.com/jpear.kagoshima" target="_blank" rel="noopener noreferrer" aria-label="Facebook（新しいタブで開く）"><svg class="fb-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg><span>Facebook</span></a>
@@ -183,6 +183,60 @@
     <article class="info-card reveal"><span class="num">04</span><h3>TPS・自工程完結・5S・標準化</h3><p>TPS（トヨタ生産方式）、自工程完結、5S、標準化、業務改善などの実務経験をもとに、ムダや手戻りを減らし現場で定着する仕組みづくりを支援します。</p></article>
     <article class="info-card reveal"><span class="num">05</span><h3>J-pearを立ち上げた理由</h3><p>企業の成長には、技術・商品だけでなく、人材・組織・仕事の仕組み・経営判断など多くの要素がつながっています。これまでの実務経験を中小企業の経営者の皆様との対話に活かし、課題の整理から今後の方向性づくりまで一緒に考えたいという想いからJ-pearを立ち上げました。</p></article>
     <article class="info-card reveal"><span class="num">06</span><h3>対応方法・業種</h3><p>全国の中小企業様を対象に、対面でお話しします。訪問相談もご相談いただけます。製造業ほか、建設・土木、不動産、農業、水産、運輸、サービス業など幅広い業種のご相談に対応します。</p></article>
+  </div>
+
+  <div id="articles" class="articles-block reveal">
+    <div class="articles-head">
+      <span class="section-index">NOTE</span>
+      <h3>考え方は、記事で。</h3>
+      <p>左が古い記事、右へ行くほど新しい記事です。真ん中の記事を押すと、ここで全文が読めます。</p>
+    </div>
+    <div class="article-filters" aria-label="記事の分け目">
+      <button type="button" class="article-filter is-active" data-article-filter="すべて">すべて</button>
+      <button type="button" class="article-filter" data-article-filter="偉人の教え">偉人の教え</button>
+      <button type="button" class="article-filter" data-article-filter="仕事の悩み">仕事の悩み</button>
+      <button type="button" class="article-filter" data-article-filter="AI活用">AI活用</button>
+    </div>
+    <div class="article-stage" id="articleStage">
+      <a class="article-card" data-category="仕事の悩み" data-article-id="n0384d0bd6104" href="https://note.com/natty_liger6858/n/n0384d0bd6104">
+        <img src="assets/images/note-meeting.webp" alt="会議が長引く会社には、共通する3つの理由があるの表紙" width="800" height="419" loading="lazy">
+        <span class="article-meta">仕事の悩み｜2026.12.19</span><strong>会議が長引く会社には、共通する3つの理由がある</strong><span class="article-read">押すと全文が開きます　→</span>
+      </a>
+      <a class="article-card" data-category="仕事の悩み" data-article-id="nc0d866bcea47" href="https://note.com/natty_liger6858/n/nc0d866bcea47">
+        <img src="assets/images/note-yukyu.webp" alt="有給の理由を聞く会社は、休む理由より『言い訳』を作らせているの表紙" width="800" height="419" loading="lazy">
+        <span class="article-meta">仕事の悩み｜2026.12.20</span><strong>有給の理由を聞く会社は、休む理由より『言い訳』を作らせている</strong><span class="article-read">押すと全文が開きます　→</span>
+      </a>
+      <a class="article-card" data-category="AI活用" data-article-id="n2ff06fc9d714" href="https://note.com/natty_liger6858/n/n2ff06fc9d714">
+        <img src="assets/images/note-music.webp" alt="Geminiで「会議、まだ終わらない！」の歌を作ってみたの表紙" width="800" height="419" loading="lazy">
+        <span class="article-meta">AI活用｜2026.12.21</span><strong>Geminiで「会議、まだ終わらない！」の歌を作ってみた</strong><span class="article-read">押すと全文が開きます　→</span>
+      </a>
+      <a class="article-card" data-category="偉人の教え" data-article-id="n319366f6f44a" href="https://note.com/natty_liger6858/n/n319366f6f44a">
+        <img src="assets/images/note-matsushita.webp" alt="会社は、何のために存在するのか？松下幸之助「水道哲学」から学ぶの表紙" width="800" height="419" loading="lazy">
+        <span class="article-meta">偉人の教え｜2026.12.23</span><strong>会社は、何のために存在するのか？松下幸之助「水道哲学」から学ぶ</strong><span class="article-read">押すと全文が開きます　→</span>
+      </a>
+      <a class="article-card" data-category="偉人の教え" data-article-id="n67ee6ec9be17" href="https://note.com/natty_liger6858/n/n67ee6ec9be17">
+        <img src="assets/images/note-ohno.webp" alt="同じミスが繰り返され、謝ってばかり…｜大野耐一『なぜを5回』から学ぶの表紙" width="800" height="419" loading="lazy">
+        <span class="article-meta">偉人の教え｜2026.12.25</span><strong>同じミスが繰り返され、謝ってばかり…｜大野耐一『なぜを5回』から学ぶ</strong><span class="article-read">押すと全文が開きます　→</span>
+      </a>
+      <a class="article-card article-all" href="https://note.com/natty_liger6858">
+        <span class="article-all-mark">note</span><strong>記事をすべて見る</strong><span class="article-read">noteの一覧へ　→</span>
+      </a>
+      <button type="button" class="article-arrow article-prev" aria-label="古い記事へ">‹</button>
+      <button type="button" class="article-arrow article-next" aria-label="新しい記事へ">›</button>
+    </div>
+    <div class="article-dots" id="articleDots" aria-hidden="true"></div>
+  </div>
+
+  <div class="article-reader" id="articleReader" hidden>
+    <div class="article-reader-backdrop" data-reader-close></div>
+    <div class="article-reader-panel" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+      <button type="button" class="article-reader-close" data-reader-close aria-label="閉じてホームページに戻る">×</button>
+      <img id="readerCover" src="" alt="">
+      <span class="article-meta" id="readerMeta"></span>
+      <h3 id="readerTitle"></h3>
+      <div class="article-reader-body" id="readerBody"></div>
+    </div>
+      <button type="button" class="article-reader-back" data-reader-close>閉じてホームページに戻る</button>
   </div>
 </section>
 
