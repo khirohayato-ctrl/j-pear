@@ -218,3 +218,26 @@ body{padding-top:78px}
 .article-reader-back{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));z-index:102;width:min(430px,88vw);appearance:none;background:var(--navy);border:1px solid var(--gold);color:#f4e5b8;font:inherit;font-weight:700;font-size:16px;padding:17px;border-radius:999px;cursor:pointer;box-shadow:0 16px 40px rgba(0,0,0,.35)}
 @media(max-width:820px){.article-stage{height:440px}}
 @media(max-width:520px){.article-stage{height:420px}.article-arrow{width:42px;height:42px}.article-reader-panel h3{margin:8px 22px 14px}.article-reader-body{margin:0 22px}.article-reader-panel .article-meta{padding:20px 22px 0}.article-reader-note{margin:24px 22px 0}}
+
+/* 携帯幅：トップ見出しのはみ出し修正（2026-12-31） */
+@media(max-width:520px){
+ .hero{grid-template-columns:minmax(0,1fr)}
+ .hero-copy,.hero-visual{min-width:0;max-width:100%}
+ .hero h1{overflow-wrap:break-word}
+ .hero h1 .hero-brand{display:block;font-size:.8em;line-height:1.55;letter-spacing:.01em}
+ .hero-lead,.hero-text{overflow-wrap:break-word}
+ .hero-tags li{white-space:normal;text-align:center}
+ .hero-actions .button,.hero-actions .text-link{white-space:normal;text-align:center}
+}
+
+/* トップ写真の高さを約2/3に（2026-12-31） */
+.top-banner img{height:clamp(85px,16vw,181px)}
+.hero{min-height:414px;padding-top:47px;padding-bottom:47px}
+@media(max-width:820px){
+ .top-banner img{height:clamp(79px,25.3vw,127px)}
+ .hero{padding-top:35px;padding-bottom:39px;gap:23px}
+}
+@media(max-width:520px){
+ .top-banner img{height:auto;aspect-ratio:1179/299;object-fit:contain}
+ .hero{padding-top:29px;padding-bottom:33px}
+}
